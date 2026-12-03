@@ -44,7 +44,8 @@ import statistics
 import sys
 from collections import Counter, defaultdict
 
-GROUPS = {"minuta": "BBCC", "malampuzhaensis": "BBCC",
+GROUPS = {"minuta": "BBCC", "malampuzhaensis": "BBCC", "punctata": "BBCC",
+          "officinalis": "CC", "rhizomatis": "CC", "eichingeri": "CC",
           "alta": "CCDD", "grandiglumis": "CCDD", "latifolia": "CCDD"}
 
 

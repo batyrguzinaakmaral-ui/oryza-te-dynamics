@@ -106,10 +106,17 @@ def load_busco(path, keep_status):
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--ref", default="", help="reference genome id (default: GCA_008326285.1 O. officinalis)")
+    ap.add_argument("--queries", default="", help="comma-separated query genome ids (default: the 5 GCA allotetraploids)")
     ap.add_argument("--rte-dir", default=".")
     ap.add_argument("--outdir",
                     default="dual_students_te_oryza_nku/data/te_atlas_step4")
     args = ap.parse_args()
+    global REF, QUERIES
+    if args.ref:
+        REF = args.ref
+    if args.queries:
+        QUERIES = [q for q in args.queries.split(",") if q]
     os.makedirs(args.outdir, exist_ok=True)
 
     # ---- sequence length summaries -------------------------------------
