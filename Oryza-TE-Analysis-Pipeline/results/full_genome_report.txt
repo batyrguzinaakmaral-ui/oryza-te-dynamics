@@ -1,0 +1,54 @@
+Full-genome (non-intact-only) TE composition -- CC-clade
+============================================================
+
+CAVEAT: overlaps merged WITHIN each classification only, not
+across classifications. See script docstring.
+
+GCA_008326285.1_Oryza_officinalis_CC (Oryza_officinalis, CC)
+  Total TE: 68.87% of genome (sum across 23 classes, within-class overlap-merged)
+    LTR/unknown      23.80%  (LTR_retrotransposon)
+    LTR/Gypsy        16.71%  (Gypsy_LTR_retrotransposon)
+    DNA/Helitron      8.47%  (helitron)
+    DNA/DTC           6.51%  (CACTA_TIR_transposon)
+    DNA/DTM           3.37%  (Mutator_TIR_transposon)
+
+GCA_048166525.1_Oryza_minuta_BBCC (Oryza_minuta, BBCC)
+  Total TE: 66.45% of genome (sum across 25 classes, within-class overlap-merged)
+    LTR/unknown      21.94%  (LTR_retrotransposon)
+    LTR/Gypsy        14.78%  (repeat_region)
+    DNA/Helitron      7.47%  (helitron)
+    DNA/DTC           7.42%  (CACTA_TIR_transposon)
+    DNA/DTM           3.84%  (Mutator_TIR_transposon)
+
+GCA_048564985.1_Oryza_malampuzhaensis_BBCC (Oryza_malampuzhaensis, BBCC)
+  Total TE: 63.65% of genome (sum across 23 classes, within-class overlap-merged)
+    LTR/unknown      17.59%  (LTR_retrotransposon)
+    LTR/Gypsy        15.78%  (Gypsy_LTR_retrotransposon)
+    DNA/Helitron      8.92%  (helitron)
+    DNA/DTC           6.20%  (CACTA_TIR_transposon)
+    DNA/DTM           3.77%  (Mutator_TIR_transposon)
+
+GCA_047899615.1_Oryza_alta_CCDD (Oryza_alta, CCDD)
+  Total TE: 63.65% of genome (sum across 25 classes, within-class overlap-merged)
+    LTR/unknown      20.47%  (LTR_retrotransposon)
+    LTR/Gypsy        15.95%  (Gypsy_LTR_retrotransposon)
+    DNA/Helitron      7.66%  (helitron)
+    DNA/DTC           6.13%  (CACTA_TIR_transposon)
+    DNA/DTM           2.91%  (Mutator_TIR_transposon)
+
+GCA_048174585.1_Oryza_latifolia_CCDD (Oryza_latifolia, CCDD)
+  Total TE: 69.76% of genome (sum across 23 classes, within-class overlap-merged)
+    LTR/Gypsy        22.93%  (Gypsy_LTR_retrotransposon)
+    LTR/unknown      21.06%  (LTR_retrotransposon)
+    DNA/Helitron      7.48%  (helitron)
+    DNA/DTC           5.50%  (CACTA_TIR_transposon)
+    LTR/Copia         3.66%  (Copia_LTR_retrotransposon)
+
+GCA_048188845.1_Oryza_grandiglumis_CCDD (Oryza_grandiglumis, CCDD)
+  Total TE: 62.90% of genome (sum across 24 classes, within-class overlap-merged)
+    LTR/unknown      24.36%  (LTR_retrotransposon)
+    LTR/Gypsy        12.72%  (Gypsy_LTR_retrotransposon)
+    DNA/Helitron      7.63%  (helitron)
+    DNA/DTC           5.08%  (CACTA_TIR_transposon)
+    LTR/Copia         3.09%  (Copia_LTR_retrotransposon)
+

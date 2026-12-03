@@ -1,0 +1,116 @@
+[daniilgerassimov@gatekeeper ~]$ shell
+Last login: Wed Oct 21 23:43:51 2026 from hpc.arizona.edu
+(puma) [daniilgerassimov@wentletrap ~]$ ls
+dual_students_backup_20261012.tar.gz  ondemand
+(puma) [daniilgerassimov@wentletrap ~]$ cd /xdisk/dcopetti/mdalam/rte
+(puma) [daniilgerassimov@wentletrap rte]$ ls
+busco_phylo                        inspect_edta_directory.sh            rv2_crossref.tsv
+cc_karyotype_te_collinearity.html  inspect_synteny_resources.sh         rv2_seqname_map.tsv
+cm                                 inspect_testats_and_completeness.sh  _setup
+combined_annotations               make_sofia_dataset.py                step10_subgenome_junctions.py
+data                               nlr                                  step11_te_density_tracks.py
+dual_students_te_oryza_nku         oryza_assemblies_full.jsonl          step12_subgenome_te.py
+edta                               oryza_assemblies_full.tsv            step3_full_genome_te_composition.py
+excluded_partial.tsv               oryza_chromosomes.tsv                step4_busco_orthologs.py
+find_aa_annotation_files.py        oryza_genomes.tsv                    step5_synteny_blocks.py
+gene_annotations_ncomms2024        oryza_intact_te.tsv.gz               step6_te_at_breakpoints.py
+gfa                                __pycache__                          step8_busco_phylogeny.py
+gfai                               README.md                            step9_subgenome_mosaic.py
+
+
+(puma) [daniilgerassimov@wentletrap rte]$ ls
+busco_phylo                        inspect_synteny_resources.sh         _setup
+cc_karyotype_te_collinearity.html  inspect_testats_and_completeness.sh  step10_subgenome_junctions.py
+cm                                 make_sofia_dataset.py                step11_te_density_tracks.py
+combined_annotations               nlr                                  step12_subgenome_te.py
+data                               oryza_assemblies_full.jsonl          step13_chr1_focus.py
+dual_students_te_oryza_nku         oryza_assemblies_full.tsv            step3_full_genome_te_composition.py
+edta                               oryza_chromosomes.tsv                step4_busco_orthologs.py
+excluded_partial.tsv               oryza_genomes.tsv                    step5_synteny_blocks.py
+find_aa_annotation_files.py        oryza_intact_te.tsv.gz               step6_te_at_breakpoints.py
+gene_annotations_ncomms2024        __pycache__                          step8_busco_phylogeny.py
+gfa                                README.md                            step9_subgenome_mosaic.py
+gfai                               rv2                                  te
+inspect_cm_and_nlr.sh              rv2_crossref.tsv
+inspect_edta_directory.sh          rv2_seqname_map.tsv
+(puma) [daniilgerassimov@wentletrapls
+busco_phylo                        inspect_synteny_resources.sh         _setup
+cc_karyotype_te_collinearity.html  inspect_testats_and_completeness.sh  step10_subgenome_junctions.py
+cm                                 make_sofia_dataset.py                step11_te_density_tracks.py
+combined_annotations               nlr                                  step12_subgenome_te.py
+data                               oryza_assemblies_full.jsonl          step13_chr1_focus.py
+dual_students_te_oryza_nku         oryza_assemblies_full.tsv            step3_full_genome_te_composition.py
+edta                               oryza_chromosomes.tsv                step4_busco_orthologs.py
+excluded_partial.tsv               oryza_genomes.tsv                    step5_synteny_blocks.py
+find_aa_annotation_files.py        oryza_intact_te.tsv.gz               step6_te_at_breakpoints.py
+gene_annotations_ncomms2024        __pycache__                          step8_busco_phylogeny.py
+gfa                                README.md                            step9_subgenome_mosaic.py
+gfai                               rv2                                  te
+inspect_cm_and_nlr.sh              rv2_crossref.tsv
+inspect_edta_directory.sh          rv2_seqname_map.tsv
+(puma) [daniilgerassimov@wentletrap rte]$ python step13_chr1_focus.py
+usage: step13_chr1_focus.py [-h] --orthologs-dir ORTHOLOGS_DIR --segments SEGMENTS --windows WINDOWS --outdir OUTDIR
+                            [--ref-chr REF_CHR] [--min-genes MIN_GENES] [--same-mb SAME_MB]
+step13_chr1_focus.py: error: the following arguments are required: --orthologs-dir, --segments, --windows, --outdir
+(puma) [daniilgerassimov@wentletrapD=dual_students_te_oryza_nku/dataku/data
+python3 step13_chr1_focus.py --orthologs-dir $D/te_atlas_step4 \
+  --segments $D/te_atlas_step9/subgenome_segments.tsv \
+  --windows $D/te_atlas_step11/te_density_windows.tsv \
+  --outdir $D/te_atlas_step13
+
+[alta] chromosomes with >= 30 orthologs of BDMV01000001.1:
+  CP140538.1: 918 genes, ref 0.1-69.7 Mb, segments=1, TE=52.4%
+     D    0.0-  52.3 Mb  genes= 905  ref    0.1-  69.5  TE  52.4  LTR  29.9  DNA  21.7  intact  2.0
+  CP140537.1: 662 genes, ref 15.4-69.6 Mb, segments=2, TE=51.3%
+     D    0.5-  12.6 Mb  genes= 368  ref    nan-   nan  TE  42.6  LTR  21.1  DNA  20.9  intact  2.7
+     C   12.7-  52.0 Mb  genes= 641  ref   15.4-  69.6  TE  53.4  LTR  29.5  DNA  23.2  intact  2.3
+     junction D>C at ref ~nan Mb
+  CP140547.1: 272 genes, ref 0.0-45.4 Mb, segments=1, TE=57.6%
+     C    0.0-  46.0 Mb  genes= 607  ref    0.0-  45.4  TE  57.5  LTR  33.5  DNA  23.3  intact  2.1
+
+[grandiglumis] chromosomes with >= 30 orthologs of BDMV01000001.1:
+  CM106861.1: 927 genes, ref 0.1-69.7 Mb, segments=1, TE=49.2%
+     D    0.0-  49.0 Mb  genes= 903  ref    0.1-  69.6  TE  49.2  LTR  28.1  DNA  20.7  intact  2.2
+  CM106849.1: 665 genes, ref 15.4-69.6 Mb, segments=2, TE=48.0%
+     D    0.1-  12.4 Mb  genes= 387  ref    nan-   nan  TE  40.0  LTR  20.5  DNA  19.1  intact  2.6
+     C   12.6-  49.5 Mb  genes= 639  ref   15.4-  69.6  TE  50.6  LTR  27.6  DNA  22.4  intact  2.5
+     junction D>C at ref ~nan Mb
+  CM106854.1: 270 genes, ref 0.0-45.4 Mb, segments=1, TE=55.3%
+     C    0.1-  42.8 Mb  genes= 605  ref    0.0-  45.4  TE  55.3  LTR  33.1  DNA  21.6  intact  2.2
+
+[latifolia] chromosomes with >= 30 orthologs of BDMV01000001.1:
+  CM106791.1: 932 genes, ref 0.0-69.7 Mb, segments=1, TE=57.5%
+     C    0.0-  61.0 Mb  genes= 890  ref    0.0-  69.7  TE  57.5  LTR  35.1  DNA  21.7  intact  2.1
+  CM106801.1: 929 genes, ref 0.0-69.7 Mb, segments=1, TE=58.6%
+     D    0.1-  62.4 Mb  genes= 891  ref    0.0-  69.7  TE  58.6  LTR  39.6  DNA  18.0  intact  1.9
+
+[malampuzhaensis] chromosomes with >= 30 orthologs of BDMV01000001.1:
+  CM108773.1: 931 genes, ref 0.0-69.7 Mb, segments=2, TE=54.2%
+     C    0.2-  48.8 Mb  genes= 708  ref    0.0-  58.5  TE  56.1  LTR  31.7  DNA  24.3  intact  1.8
+     B   48.9-  56.8 Mb  genes= 216  ref   58.8-  69.7  TE  42.4  LTR  18.9  DNA  22.8  intact  2.4
+     junction C>B at ref ~58.6 Mb
+  CM108761.1: 925 genes, ref 0.0-69.7 Mb, segments=2, TE=51.4%
+     B    0.0-  42.7 Mb  genes= 706  ref    0.0-  58.5  TE  52.6  LTR  27.4  DNA  24.7  intact  2.5
+     C   42.8-  51.4 Mb  genes= 216  ref   58.8-  69.7  TE  45.1  LTR  21.7  DNA  23.1  intact  2.6
+     junction B>C at ref ~58.6 Mb
+
+[minuta] chromosomes with >= 30 orthologs of BDMV01000001.1:
+  CM106827.1: 932 genes, ref 0.0-69.7 Mb, segments=2, TE=56.7%
+     C    0.1-  51.4 Mb  genes= 709  ref    0.0-  58.5  TE  58.6  LTR  33.8  DNA  24.7  intact  2.0
+     B   51.5-  59.8 Mb  genes= 214  ref   58.8-  69.7  TE  45.1  LTR  21.6  DNA  23.0  intact  2.5
+     junction C>B at ref ~58.6 Mb
+  CM106815.1: 930 genes, ref 0.0-69.7 Mb, segments=2, TE=53.5%
+     B    0.0-  44.5 Mb  genes= 709  ref    0.0-  58.5  TE  54.9  LTR  29.6  DNA  24.9  intact  2.3
+     C   44.6-  53.4 Mb  genes= 214  ref   58.8-  69.7  TE  47.2  LTR  23.8  DNA  23.2  intact  3.4
+     junction B>C at ref ~58.6 Mb
+
+Junctions on the reference axis (same exchange if within 1.0 Mb and same direction):
+  ref    nan Mb  alta             CP140537.1       D>C
+  ref    nan Mb  grandiglumis     CM106849.1       D>C
+  ref  58.63 Mb  malampuzhaensis  CM108773.1       C>B
+  ref  58.63 Mb  malampuzhaensis  CM108761.1       B>C
+  ref  58.63 Mb  minuta           CM106827.1       C>B
+  ref  58.63 Mb  minuta           CM106815.1       B>C
+
+Files in dual_students_te_oryza_nku/data/te_atlas_step13: chr1_chromosomes.tsv, chr1_segments.tsv, chr1_junctions.tsv, chr1_report.txt
+(puma) [daniilgerassimov@wentletrap rte]$
