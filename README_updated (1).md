@@ -1,0 +1,210 @@
+# Transposable Element Dynamics and Genome Rearrangements in *Oryza* Genomes
+
+## Project Overview
+
+This repository contains the bioinformatic pipeline, data analysis scripts, and visualization tools for investigating Transposable Element (TE) dynamics across the genus *Oryza*, with a specific focus on species harbouring **CC, BBCC, and CCDD genomes**.
+
+The project aims to assess TE abundance, superfamily composition, and evolutionary dynamics (expansions/contractions), test and validate the **RiTE database**, and correlate TE distribution with large-scale structural variations (inversions and genome rearrangements).
+
+---
+
+## Deliverables & Objectives
+
+1. **Standardized TE Annotation:** Genome-wide annotation of representative *Oryza* species using established pipelines (EDTA, RepeatMasker).
+2. **RiTE Database Validation:** Evaluation of the RiTE database against newly annotated genomes to identify missing, redundant, or misclassified TE families.
+3. **Comparative Analysis (CC-genome Focus):** Comparative profiling of TE content across 9 global species containing CC genome types (3 CC, 3 BBCC, 3 CCDD).
+4. **TE Dynamics & Genome Rearrangements:** Correlating TE locations and lineage-specific activity with structural inversions and synteny breakpoints.
+5. **Visualization & Reproducible Workflow:** Publication-quality figures, summary tables, and documented computational workflows.
+6. **Final Deliverable & Poster:** Written research report and poster presentation summarizing methods, results, and biological insights.
+
+---
+
+## Target Species & Genome Assemblies (CC-Clade Focus)
+
+### Rationale for Focusing on the CC Genome Clade
+
+Species possessing the **CC genome** (and its polyploid combinations **BBCC** and **CCDD**) represent a critical evolutionary lineage in the genus *Oryza* for several key reasons:
+
+1. **Global Geographic & Ecological Diversity:** Unlike the cultivated AA genome species, CC-bearing species are widely distributed across diverse global ecosystems—spanning Asia, Africa, and the Americas. This global distribution provides a unique framework to study how TE dynamics correlate with biogeography, ecology, and environmental adaptation.
+2. **Polyploid & Hybridization Dynamics:** Comparing diploid CC species (*O. officinalis*) with allopolyploids (**BBCC**: *O. minuta*, *O. malampuzhaensis*; **CCDD**: *O. alta*, *O. latifolia*, *O. grandiglumis*) allows us to investigate how transposable elements behave during genome merging (polyploidization) and whether TE family expansions/contractions drive structural divergence between subgenomes.
+3. **Drivers of Structural Variation & Inversions:** TEs are major catalysts for chromosomal inversions, translocations, and synteny breakpoints. Studying TE activity across these representative genomes helps elucidate the precise mechanisms underlying genome-rearrangement dynamics across the *Oryza* genus.
+
+### Conceptual Overview of Target Genotypes
+
+| Genome Type | Representative Species | Geographic Distribution |
+| :--- | :--- | :--- |
+| **CC** | *Oryza officinalis*, *Oryza rhizomatis*, *Oryza eichingeri* | Asia / Africa |
+| **BBCC** | *Oryza punctata* (allopolyploid), *Oryza minuta*, *Oryza malampuzhaensis* | Africa / Asia |
+| **CCDD** | *Oryza latifolia*, *Oryza alta*, *Oryza grandiglumis* | Americas |
+
+### Assembly Selection & Availability
+
+The target set comprises **9 species** across CC, BBCC, and CCDD genome types. The project update indicates that assemblies are now available for all 9 target species.
+
+The repository snapshot used to prepare this README contains accession numbers and analysis records for six species. Accession numbers for the other three species were not present in the supplied repository files, so they are marked below as not recorded in this repository snapshot rather than being guessed.
+
+| Genome Type | Species | Geographic Distribution | Assembly Accession | Availability in project |
+| :--- | :--- | :--- | :--- | :--- |
+| **CC** | *Oryza officinalis* | Asia / Africa | `GCA_008326285.1` | Available; included in repository analysis data |
+| **CC** | *Oryza eichingeri* | Africa | Not recorded in repository snapshot | Available; accession to be added to metadata |
+| **CC** | *Oryza rhizomatis* | Asia | Not recorded in repository snapshot | Available; accession to be added to metadata |
+| **BBCC** | *Oryza minuta* | Asia | `GCA_048166525.1` | Available; included in repository analysis data |
+| **BBCC** | *Oryza malampuzhaensis* | Asia | `GCA_048564985.1` | Available; included in repository analysis data |
+| **BBCC** | *Oryza punctata* | Africa | Not recorded in repository snapshot | Available; accession to be added to metadata |
+| **CCDD** | *Oryza alta* | Americas | `GCA_047899615.1` | Available; included in repository analysis data |
+| **CCDD** | *Oryza latifolia* | Americas | `GCA_048174585.1` | Available; included in repository analysis data |
+| **CCDD** | *Oryza grandiglumis* | Americas | `GCA_048188845.1` | Available; included in repository analysis data |
+
+**Analysis-data scope in this repository snapshot:** the file `Oryza-TE-Analysis-Pipeline/results/cc_clade_genome_annot.tsv` contains six species (*O. officinalis*, *O. minuta*, *O. malampuzhaensis*, *O. alta*, *O. latifolia*, and *O. grandiglumis*). The full-genome TE composition report in the same results directory also reports these six species. Therefore, figures and numerical summaries generated from those files should be read as six-species results; assembly availability for all nine target species does not by itself mean that all nine are already represented in the current analysis tables.
+
+---
+
+## Main Figures
+
+The five figures below are the selected primary visualizations for the main body of this README. They are arranged two per row to keep the page compact while remaining readable.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><strong>Total TE Domain Content Across *Oryza* Genomes</strong></p>
+      <p align="center"><img src="docs/poster/7_Total%20TE%20Domain%20Content%20Across%20Oryza%20Genomes.png" alt="Total TE Domain Content Across *Oryza* Genomes" width="100%"></p>
+      <p align="center"><sub>Total TE domain content across *Oryza* genomes.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><strong>TE Density in *Oryza officinalis*</strong></p>
+      <p align="center"><img src="docs/poster/fig_karyotype_officinalis_density.png" alt="TE Density in *Oryza officinalis*" width="100%"></p>
+      <p align="center"><sub>TE density across *O. officinalis* chromosomes in 1 Mb windows.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><strong>Relative TE Abundance Across CC-Clade Species</strong></p>
+      <p align="center"><img src="docs/poster/1_Relative%20TE%20Abundance%20%28row-standardized%29%20across%20CC-cIade%20Species.png" alt="Relative TE Abundance Across CC-Clade Species" width="100%"></p>
+      <p align="center"><sub>Relative TE abundance (row-standardized) across CC-clade species.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><strong>Intact TE Element Length Range</strong></p>
+      <p align="center"><img src="docs/poster/3_Intact%20TE%20Element%20Length%20Range%20with%20Annotated%20Values.png" alt="Intact TE Element Length Range" width="100%"></p>
+      <p align="center"><sub>Minimum, median, and maximum intact TE element lengths (bp) for each genome × TE class.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><strong>BUSCO Macro-Synteny</strong></p>
+      <p align="center"><img src="docs/poster/8_BUSCO%20macro-synteny:%20allotetraploids%20vs.%20O.%20officinalis%20%28CC%29.png" alt="BUSCO Macro-Synteny" width="100%"></p>
+      <p align="center"><sub>BUSCO macro-synteny: allotetraploids versus *O. officinalis* (CC).</sub></p>
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
+## Structural Variation, Chromosome-Level Figures & Additional Visualizations
+
+Additional chromosome-level visualizations and exploratory figures are retained in the repository. They are listed in the figure gallery after the team and acknowledgments section below.
+
+---
+
+## Repository Structure
+
+| Directory / File | Description |
+| :--- | :--- |
+| `Oryza-TE-Analysis-Pipeline/R/` | R scripts for TE analysis, breakpoint analysis, subgenome comparisons, and figure generation |
+| `Oryza-TE-Analysis-Pipeline/scripts/` | Python and shell scripts for data preparation, genome analysis, synteny, breakpoint analysis, and chromosome visualizations |
+| `Oryza-TE-Analysis-Pipeline/results/` | Result tables, reports, trees, and intermediate analysis outputs |
+| `docs/poster/` | Main poster figures, exploratory plots, karyotype visualizations, and PDF figure drafts |
+| `src/` | Source directory |
+| `workflow/` | Workflow directory |
+| `LICENSE` | Repository license |
+| `README.md` | Project documentation |
+
+---
+
+## Tech Stack & Tools
+
+* **Environments:** CyVerse Discovery Environment / UArizona HPC (Open OnDemand)
+* **Languages:** Python (Pandas, NumPy, Biopython, Seaborn), R (ggplot2, GenomicRanges, tidyverse)
+* **TE Tools:** EDTA, RepeatMasker, BLAST+, RiTE Database
+
+---
+
+## Project Team & Acknowledgments
+
+* **Investigators:**
+  * **Akmaral Batyrguzhina** — [akmaralb@arizona.edu](mailto:akmaralb@arizona.edu)
+  * **Daniil Gerassimov** — [daniilgerassimov@arizona.edu](mailto:daniilgerassimov@arizona.edu)
+  * **Sofiya Sinitsina** — [sofiyasinitsina@arizona.edu](mailto:sofiyasinitsina@arizona.edu)
+* **PIs:**
+  * **Andrea Zuccolo** — [azuccolo@arizona.edu](mailto:azuccolo@arizona.edu)
+  * **Md Nafis Ul Alam** — [mdalam@arizona.edu](mailto:mdalam@arizona.edu)
+  * **Rod A. Wing** — [rwing@arizona.edu](mailto:rwing@arizona.edu)
+* **Institution & Facility:**
+  * **University of Arizona (UArizona)** — BIO5 Institute (Keating Bioresearch Building) / W.M. Keck Center for Genome Sciences
+
+---
+
+## Figure Gallery
+
+All remaining figures are kept in this supplementary gallery. The five selected main figures above are intentionally not repeated here. PNG files are displayed as compact previews; PDF drafts are linked because GitHub Markdown does not render PDF files as inline images.
+
+### Additional comparative, exploratory, and chromosome-level figures
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/1_exploratory/rplot_09_exploratory_draft.png" alt="rplot 09 exploratory draft" width="100%"></p><p align="center"><sub>rplot 09 exploratory draft</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/1_total_domains_per_species_R.png" alt="1 total domains per species R" width="100%"></p><p align="center"><sub>1 total domains per species R</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/2_Genome%20Size%20vs.%20Intact%20TE%20Content.png" alt="2 Genome Size vs. Intact TE Content" width="100%"></p><p align="center"><sub>2 Genome Size vs. Intact TE Content</sub></p></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/2_exploratory/rplot_07_exploratory_draft.png" alt="rplot 07 exploratory draft" width="100%"></p><p align="center"><sub>rplot 07 exploratory draft</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/3_exploratory/1002_fig6_te_burden_bars.png" alt="1002 fig6 te burden bars" width="100%"></p><p align="center"><sub>1002 fig6 te burden bars</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/4_Intact%20TE%20Element%20Length%20Range%20by%20Class%20and%20Species.png" alt="4 Intact TE Element Length Range by Class and Species" width="100%"></p><p align="center"><sub>4 Intact TE Element Length Range by Class and Species</sub></p></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/4_exploratory/1002_fig2_draft_layout_supp.png" alt="1002 fig2 draft layout supp" width="100%"></p><p align="center"><sub>1002 fig2 draft layout supp</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/4_exploratory/fig09_cc_clade_vs_genus_enrichment.png" alt="fig09 cc clade vs genus enrichment" width="100%"></p><p align="center"><sub>fig09 cc clade vs genus enrichment</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/5_Intact%20vs.%20Decayed%20TE%20Fraction%20by%20Class%20and%20Species.png" alt="5 Intact vs. Decayed TE Fraction by Class and Species" width="100%"></p><p align="center"><sub>5 Intact vs. Decayed TE Fraction by Class and Species</sub></p></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/5_exploratiry/fig08_intact_te_absolute_log.png" alt="fig08 intact te absolute log" width="100%"></p><p align="center"><sub>fig08 intact te absolute log</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/6_Share%20of%20TE%20Content%20Still%20Structurally%20Intact,%20by%20Class.png" alt="6 Share of TE Content Still Structurally Intact, by Class" width="100%"></p><p align="center"><sub>6 Share of TE Content Still Structurally Intact, by Class</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/alta_density/10_fig_karyotype_grandiglumis_density.png" alt="10 fig karyotype grandiglumis density" width="100%"></p><p align="center"><sub>10 fig karyotype grandiglumis density</sub></p></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/alta_density/9_fig_karyotype_alta_density.png" alt="9 fig karyotype alta density" width="100%"></p><p align="center"><sub>9 fig karyotype alta density</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/fig_karyotype_alta_recent.png" alt="fig karyotype alta recent" width="100%"></p><p align="center"><sub>fig karyotype alta recent</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/fig_karyotype_grandiglumis_recent.png" alt="fig karyotype grandiglumis recent" width="100%"></p><p align="center"><sub>fig karyotype grandiglumis recent</sub></p></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/fig_karyotype_latifolia_density.png" alt="fig karyotype latifolia density" width="100%"></p><p align="center"><sub>fig karyotype latifolia density</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/fig_karyotype_latifolia_recent.png" alt="fig karyotype latifolia recent" width="100%"></p><p align="center"><sub>fig karyotype latifolia recent</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/fig_karyotype_malampuzhaensis_density.png" alt="fig karyotype malampuzhaensis density" width="100%"></p><p align="center"><sub>fig karyotype malampuzhaensis density</sub></p></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/fig_karyotype_malampuzhaensis_recent.png" alt="fig karyotype malampuzhaensis recent" width="100%"></p><p align="center"><sub>fig karyotype malampuzhaensis recent</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/fig_karyotype_minuta_density.png" alt="fig karyotype minuta density" width="100%"></p><p align="center"><sub>fig karyotype minuta density</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/fig_karyotype_minuta_recent.png" alt="fig karyotype minuta recent" width="100%"></p><p align="center"><sub>fig karyotype minuta recent</sub></p></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/fig_karyotype_officinalis_recent.png" alt="fig karyotype officinalis recent" width="100%"></p><p align="center"><sub>fig karyotype officinalis recent</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/fig_total_TE_per_genome.png" alt="fig total TE per genome" width="100%"></p><p align="center"><sub>fig total TE per genome</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/fig_tree_TE.png" alt="fig tree TE" width="100%"></p><p align="center"><sub>fig tree TE</sub></p></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/plot7b_chromosome_pairing.png" alt="plot7b chromosome pairing" width="100%"></p><p align="center"><sub>plot7b chromosome pairing</sub></p></td>
+    <td width="33%"></td>
+    <td width="33%"></td>
+  </tr>
+</table>
+
+### PDF figure drafts
+
+- [`rplot_08_exploratory_draft.pdf`](docs/poster/1_exploratory/rplot_08_exploratory_draft.pdf)
+- [`rplot_06_exploratory_draft.pdf`](docs/poster/2_exploratory/rplot_06_exploratory_draft.pdf)
+- [`rplot_05_exploratory_draft.pdf`](docs/poster/3_exploratory/rplot_05_exploratory_draft.pdf)
+- [`rplot_03_exploratory_draft.pdf`](docs/poster/5_exploratiry/rplot_03_exploratory_draft.pdf)
+- [`1002_fig5_intact_te_absolute_log.pdf`](docs/poster/6_exploratory/1002_fig5_intact_te_absolute_log.pdf)
+- [`rplot_04_exploratory_draft.pdf`](docs/poster/6_exploratory/rplot_04_exploratory_draft.pdf)
+
+### Figure inventory
+
+For the original figure inventory and notes stored with the poster assets, see [`docs/poster/README.md Poster & Figure Inventory`](docs/poster/README.md%20Poster%20%26%20Figure%20Inventory).
