@@ -65,10 +65,8 @@ The five figures below are the selected primary visualizations for the main body
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <p align="center"><strong>Total TE Domain Content Across *Oryza* Genomes</strong></p>
-      <p align="center"><img src="docs/poster/7_Total%20TE%20Domain%20Content%20Across%20Oryza%20Genomes.png" alt="Total TE Domain Content Across *Oryza* Genomes" width="100%"></p>
-      <p align="center"><sub>Total TE domain content across *Oryza* genomes.</sub></p>
+ <td width="33%" valign="top"><p align="center"><img src="docs/poster/1_total_domains_per_species_R.png" alt="1 total domains per species R" width="100%"></p><p align="center"><sub>1 total domains per species R</sub></p></td>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/2_Genome%20Size%20vs.%20Intact%20TE%20Content.png" alt="2 Genome Size vs. Intact TE Content" width="100%"></p><p align="center"><sub>2 Genome Size vs. Intact TE Content</sub></p></td>
     </td>
     <td width="50%" valign="top">
       <p align="center"><strong>TE Density in *Oryza officinalis*</strong></p>
