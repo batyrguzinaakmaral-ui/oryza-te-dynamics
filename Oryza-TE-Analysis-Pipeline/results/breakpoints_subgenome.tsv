@@ -1,0 +1,17 @@
+query	q_chr	type	bp_start	bp_end	group	left_label	right_label	n_left	n_right	event_id	event_class	n_species_in_event	weight
+malampuzhaensis	B1	subgenome_exchange	43723106	43819034	BBCC	B	C	712	216	X001	shared_subset	2	0.5
+minuta	B1	subgenome_exchange	45614480	45711491	BBCC	B	C	719	214	X001	shared_subset	2	0.5
+malampuzhaensis	C1	subgenome_exchange	50778193	50851982	BBCC	C	B	714	216	X002	shared_subset	2	0.5
+minuta	C1	subgenome_exchange	53020230	53101199	BBCC	C	B	719	214	X002	shared_subset	2	0.5
+alta	C1	subgenome_exchange	14371474	14550314	CCDD	D	C	382	641	X003	shared_subset	2	0.5
+grandiglumis	C1	subgenome_exchange	12458119	12612186	CCDD	D	C	385	640	X003	shared_subset	2	0.5
+alta	C2	subgenome_exchange	32367808	32422345	CCDD	C	D	369	303	X004	shared_subset	2	0.5
+grandiglumis	C2	subgenome_exchange	31801641	31929612	CCDD	C	D	375	301	X004	shared_subset	2	0.5
+alta	C7	subgenome_exchange	35487603	35520709	CCDD	C	D	415	158	X005	shared_subset	2	0.5
+grandiglumis	C7	subgenome_exchange	34281586	34317375	CCDD	C	D	412	158	X005	shared_subset	2	0.5
+alta	D2	subgenome_exchange	36966856	37048604	CCDD	D	C	367	303	X006	shared_subset	2	0.5
+grandiglumis	D2	subgenome_exchange	36972294	37163815	CCDD	D	C	375	301	X006	shared_subset	2	0.5
+alta	D3	subgenome_exchange	4397845	4549082	CCDD	C	D	84	560	X007	shared_subset	2	0.5
+grandiglumis	D3	subgenome_exchange	3559760	3707871	CCDD	C	D	87	565	X007	shared_subset	2	0.5
+alta	D4	subgenome_exchange	33998205	34030831	CCDD	D	C	332	31	X008	private	1	1.0
+grandiglumis	D4	subgenome_exchange	32086418	32126159	CCDD	D	C	370	26	X009	private	1	1.0
