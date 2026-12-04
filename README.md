@@ -193,11 +193,6 @@ All remaining figures are kept in this supplementary gallery. The selected main 
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/fig_tree_TE.png" alt="fig tree TE" width="100%"></p><p align="center"><sub>fig tree TE</sub></p></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><p align="center"><img src="docs/poster/plot7b_chromosome_pairing.png" alt="plot7b chromosome pairing" width="100%"></p><p align="center"><sub>plot7b chromosome pairing</sub></p></td>
-    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_tree_superfamily_nc.png" alt="fig tree superfamily nc" width="100%"></p><p align="center"><sub>fig tree superfamily nc</sub></p></td>
-    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_tree_subgenomes.png" alt="fig tree subgenomes" width="100%"></p><p align="center"><sub>fig tree subgenomes</sub></p></td>
-  </tr>
-  <tr>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_te_per_subgenome.png" alt="fig te per subgenome" width="100%"></p><p align="center"><sub>fig te per subgenome</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_superfamily_stacked_nc.png" alt="fig superfamily stacked nc" width="100%"></p><p align="center"><sub>fig superfamily stacked nc</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_superfamily_subgenome_diff_nc.png" alt="fig superfamily subgenome diff nc" width="100%"></p><p align="center"><sub>fig superfamily subgenome diff nc</sub></p></td>
