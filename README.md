@@ -145,6 +145,12 @@ All remaining figures are kept in this supplementary gallery. The five selected 
 
 ### Additional comparative, exploratory, and chromosome-level figures
 
+## Figure Gallery
+
+All remaining figures are kept in this supplementary gallery. The selected main figures are intentionally not repeated here. PNG files are displayed as compact previews; PDF drafts are linked because GitHub Markdown does not render PDF files as inline images.
+
+
+
 <table>
   <tr>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/1_exploratory/rplot_09_exploratory_draft.png" alt="rplot 09 exploratory draft" width="100%"></p><p align="center"><sub>rplot 09 exploratory draft</sub></p></td>
@@ -188,62 +194,52 @@ All remaining figures are kept in this supplementary gallery. The five selected 
   </tr>
   <tr>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/plot7b_chromosome_pairing.png" alt="plot7b chromosome pairing" width="100%"></p><p align="center"><sub>plot7b chromosome pairing</sub></p></td>
-    <td width="33%"></td>
-    <td width="33%"></td>
-  </tr>
-## Figure Gallery
-
-All remaining figures are kept in this supplementary gallery. The selected main figures are intentionally not repeated here. PNG files are displayed as compact previews; PDF drafts are linked because GitHub Markdown does not render PDF files as inline images.
-
-### Additional comparative, exploratory, and chromosome-level figures
-
-<table>
-  <tr>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_tree_superfamily_nc.png" alt="fig tree superfamily nc" width="100%"></p><p align="center"><sub>fig tree superfamily nc</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_tree_subgenomes.png" alt="fig tree subgenomes" width="100%"></p><p align="center"><sub>fig tree subgenomes</sub></p></td>
-    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_te_per_subgenome.png" alt="fig te per subgenome" width="100%"></p><p align="center"><sub>fig te per subgenome</sub></p></td>
   </tr>
   <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_te_per_subgenome.png" alt="fig te per subgenome" width="100%"></p><p align="center"><sub>fig te per subgenome</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_superfamily_stacked_nc.png" alt="fig superfamily stacked nc" width="100%"></p><p align="center"><sub>fig superfamily stacked nc</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_superfamily_subgenome_diff_nc.png" alt="fig superfamily subgenome diff nc" width="100%"></p><p align="center"><sub>fig superfamily subgenome diff nc</sub></p></td>
-    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_gca_vs_nc_comparison.png" alt="fig gca vs nc comparison" width="100%"></p><p align="center"><sub>fig gca vs nc comparison</sub></p></td>
   </tr>
   <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_gca_vs_nc_comparison.png" alt="fig gca vs nc comparison" width="100%"></p><p align="center"><sub>fig gca vs nc comparison</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_name_vs_label_heatmap.png" alt="fig name vs label heatmap" width="100%"></p><p align="center"><sub>fig name vs label heatmap</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_exchange_breakpoints_obs_vs_null_nc.png" alt="fig exchange breakpoints obs vs null nc" width="100%"></p><p align="center"><sub>fig exchange breakpoints obs vs null nc</sub></p></td>
-    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_power_breakpoints_nc.png" alt="fig power breakpoints nc" width="100%"></p><p align="center"><sub>fig power breakpoints nc</sub></p></td>
   </tr>
   <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_power_breakpoints_nc.png" alt="fig power breakpoints nc" width="100%"></p><p align="center"><sub>fig power breakpoints nc</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/fig_power_exchange_breakpoints.png" alt="fig power exchange breakpoints" width="100%"></p><p align="center"><sub>fig power exchange breakpoints</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/chr1_alta.png" alt="chr1 alta" width="100%"></p><p align="center"><sub>chr1 alta</sub></p></td>
-    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/chr1_grandiglumis.png" alt="chr1 grandiglumis" width="100%"></p><p align="center"><sub>chr1 grandiglumis</sub></p></td>
   </tr>
   <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/chr1_grandiglumis.png" alt="chr1 grandiglumis" width="100%"></p><p align="center"><sub>chr1 grandiglumis</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/chr1_latifolia.png" alt="chr1 latifolia" width="100%"></p><p align="center"><sub>chr1 latifolia</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/chr1_malampuzhaensis.png" alt="chr1 malampuzhaensis" width="100%"></p><p align="center"><sub>chr1 malampuzhaensis</sub></p></td>
-    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/chr1_minuta.png" alt="chr1 minuta" width="100%"></p><p align="center"><sub>chr1 minuta</sub></p></td>
   </tr>
   <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/chr1_minuta.png" alt="chr1 minuta" width="100%"></p><p align="center"><sub>chr1 minuta</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/event1_BBCC_chr1_malampuzhaensis.png" alt="event1 BBCC chr1 malampuzhaensis" width="100%"></p><p align="center"><sub>event1 BBCC chr1 malampuzhaensis</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/event1_BBCC_chr1_minuta.png" alt="event1 BBCC chr1 minuta" width="100%"></p><p align="center"><sub>event1 BBCC chr1 minuta</sub></p></td>
-    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/event1_BBCC_chr1_punctata_control.png" alt="event1 BBCC chr1 punctata control" width="100%"></p><p align="center"><sub>event1 BBCC chr1 punctata control</sub></p></td>
   </tr>
   <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/event1_BBCC_chr1_punctata_control.png" alt="event1 BBCC chr1 punctata control" width="100%"></p><p align="center"><sub>event1 BBCC chr1 punctata control</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/event2_CCDD_chr2_alta.png" alt="event2 CCDD chr2 alta" width="100%"></p><p align="center"><sub>event2 CCDD chr2 alta</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/event2_CCDD_chr2_grandiglumis.png" alt="event2 CCDD chr2 grandiglumis" width="100%"></p><p align="center"><sub>event2 CCDD chr2 grandiglumis</sub></p></td>
-    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/event2_CCDD_chr2_latifolia_control.png" alt="event2 CCDD chr2 latifolia control" width="100%"></p><p align="center"><sub>event2 CCDD chr2 latifolia control</sub></p></td>
   </tr>
   <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/event2_CCDD_chr2_latifolia_control.png" alt="event2 CCDD chr2 latifolia control" width="100%"></p><p align="center"><sub>event2 CCDD chr2 latifolia control</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/event3_CCDD_C7_D4_alta.png" alt="event3 CCDD C7 D4 alta" width="100%"></p><p align="center"><sub>event3 CCDD C7 D4 alta</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/event3_CCDD_C7_D4_grandiglumis.png" alt="event3 CCDD C7 D4 grandiglumis" width="100%"></p><p align="center"><sub>event3 CCDD C7 D4 grandiglumis</sub></p></td>
-    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/event4_CCDD_ring_chr1_chr3_chr6_alta.png" alt="event4 CCDD ring chr1 chr3 chr6 alta" width="100%"></p><p align="center"><sub>event4 CCDD ring chr1 chr3 chr6 alta</sub></p></td>
   </tr>
   <tr>
+    <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/event4_CCDD_ring_chr1_chr3_chr6_alta.png" alt="event4 CCDD ring chr1 chr3 chr6 alta" width="100%"></p><p align="center"><sub>event4 CCDD ring chr1 chr3 chr6 alta</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/event4_CCDD_ring_chr1_chr3_chr6_grandiglumis.png" alt="event4 CCDD ring chr1 chr3 chr6 grandiglumis" width="100%"></p><p align="center"><sub>event4 CCDD ring chr1 chr3 chr6 grandiglumis</sub></p></td>
     <td width="33%" valign="top"><p align="center"><img src="docs/poster/unnamed/event4_CCDD_ring_latifolia_control.png" alt="event4 CCDD ring latifolia control" width="100%"></p><p align="center"><sub>event4 CCDD ring latifolia control</sub></p></td>
-    <td width="33%"></td>
   </tr>
 </table>
+
+
 
 ### PDF figure drafts
 
