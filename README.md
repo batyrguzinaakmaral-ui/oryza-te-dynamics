@@ -56,17 +56,16 @@ The target set comprises **9 species** across CC, BBCC, and CCDD genome types. T
 
 The repository snapshot used to prepare this README contains accession numbers and analysis records for six species. Accession numbers for the other three species were not present in the supplied repository files, so they are marked below as not recorded in this repository snapshot rather than being guessed.
 
-| Genome Type | Species | Geographic Distribution | Assembly Accession | Availability in project |
-| :--- | :--- | :--- | :--- | :--- |
-| **CC** | *Oryza officinalis* | Asia / Africa | `GCA_008326285.1` | Available; included in repository analysis data |
-| **CC** | *Oryza eichingeri* | Africa | Not recorded in repository snapshot | Available; accession to be added to metadata |
-| **CC** | *Oryza rhizomatis* | Asia | Not recorded in repository snapshot | Available; accession to be added to metadata |
-| **BBCC** | *Oryza minuta* | Asia | `GCA_048166525.1` | Available; included in repository analysis data |
-| **BBCC** | *Oryza malampuzhaensis* | Asia | `GCA_048564985.1` | Available; included in repository analysis data |
-| **BBCC** | *Oryza punctata* | Africa | Not recorded in repository snapshot | Available; accession to be added to metadata |
-| **CCDD** | *Oryza alta* | Americas | `GCA_047899615.1` | Available; included in repository analysis data |
-| **CCDD** | *Oryza latifolia* | Americas | `GCA_048174585.1` | Available; included in repository analysis data |
-| **CCDD** | *Oryza grandiglumis* | Americas | `GCA_048188845.1` | Available; included in repository analysis data |
+| Genome Type | Species | Geographic Distribution | Assembly Accession | 
+| :--- | :--- | :--- | :--- |   
+| **CC** | *Oryza eichingeri* | Africa | Not recorded in repository snapshot |   
+| **CC** | *Oryza rhizomatis* | Asia | Not recorded in repository snapshot |  
+| **BBCC** | *Oryza minuta* | Asia | `GCA_048166525.1` |  
+| **BBCC** | *Oryza malampuzhaensis* | Asia | `GCA_048564985.1` |  
+| **BBCC** | *Oryza punctata* | Africa | Not recorded in repository snapshot | 
+| **CCDD** | *Oryza alta* | Americas | `GCA_047899615.1` |  |
+| **CCDD** | *Oryza latifolia* | Americas | `GCA_048174585.1` |  
+| **CCDD** | *Oryza grandiglumis* | Americas | `GCA_048188845.1` |  
 
 **Analysis-data scope in this repository snapshot:** the file `Oryza-TE-Analysis-Pipeline/results/cc_clade_genome_annot.tsv` contains six species (*O. officinalis*, *O. minuta*, *O. malampuzhaensis*, *O. alta*, *O. latifolia*, and *O. grandiglumis*). The full-genome TE composition report in the same results directory also reports these six species. Therefore, figures and numerical summaries generated from those files should be read as six-species results; assembly availability for all nine target species does not by itself mean that all nine are already represented in the current analysis tables.
 
@@ -95,10 +94,7 @@ Each expected deliverable of the project description, what was done, and where t
 
 Wording: "no evidence of enrichment" is not "proof of absence". P-values are permutation p-values, uncorrected unless Holm correction is stated.
 
-
-## Main Figures
-
-The five figures below are the selected primary visualizations for the main body of this README. They are arranged two per row to keep the page compact while remaining readable.
+Figures below are the selected primary visualizations for the main body of this README. They are arranged two per row to keep the page compact while remaining readable.
 
 <table>
   <tr>
@@ -169,7 +165,7 @@ Additional chromosome-level visualizations and exploratory figures are retained 
 
 * **Environments:** CyVerse Discovery Environment / UArizona HPC (Open OnDemand)
 * **Languages:** Python (Pandas, NumPy, Biopython, Seaborn), R (ggplot2, GenomicRanges, tidyverse)
-* **TE Tools:** EDTA, RepeatMasker, BLAST+, RiTE Database
+* **TE Tools:** EDTA, BUSCO, RepeatMasker, RiTE database; Python (pandas, numpy, scipy, matplotlib), R (ggplot2, tidyverse); University of Arizona HPC (Slurm).
 
 ---
 
@@ -299,33 +295,3 @@ All remaining figures are kept in this supplementary gallery. The selected main 
 ### Figure inventory
 
 For the original figure inventory and notes stored with the poster assets, see [`docs/poster/README.md Poster & Figure Inventory`](docs/poster/README.md%20Poster%20%26%20Figure%20Inventory).
-
-
-
-
-
-
-
-
-
-
-
-
-
-55555555555555555555555555555555555555555555555555555555
-
-  ## Tools
-
-EDTA, BUSCO, RepeatMasker, RiTE database; Python (pandas, numpy, scipy, matplotlib), R (ggplot2, tidyverse); University of Arizona HPC (Slurm).
-
----
-
-### PDF figure drafts
-
-- [`rplot_08_exploratory_draft.pdf`](docs/poster/1_exploratory/rplot_08_exploratory_draft.pdf)
-- [`rplot_06_exploratory_draft.pdf`](docs/poster/2_exploratory/rplot_06_exploratory_draft.pdf)
-- [`rplot_05_exploratory_draft.pdf`](docs/poster/3_exploratory/rplot_05_exploratory_draft.pdf)
-- [`rplot_03_exploratory_draft.pdf`](docs/poster/5_exploratiry/rplot_03_exploratory_draft.pdf)
-- [`1002_fig5_intact_te_absolute_log.pdf`](docs/poster/6_exploratory/1002_fig5_intact_te_absolute_log.pdf)
-- [`rplot_04_exploratory_draft.pdf`](docs/poster/6_exploratory/rplot_04_exploratory_draft.pdf)
-- [`plot1_cc_clade_absolute_log_updated_1002.pdf`](docs/poster/unnamed/plot1_cc_clade_absolute_log%20обноленный%201002%20plot_absolute.pdf)
