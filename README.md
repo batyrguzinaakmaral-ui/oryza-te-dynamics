@@ -6,7 +6,7 @@ This repository contains the bioinformatic pipeline, data analysis scripts, and 
 
 The project aims to assess TE abundance, superfamily composition, and evolutionary dynamics (expansions/contractions), test and validate the **RiTE database**, and correlate TE distribution with large-scale structural variations (inversions and genome rearrangements).
 
-| Every number in the report, with source file and script | [`docs/final/numbers.tsv`](docs/final/numbers.tsv) |
+Every number in the report, with source file and script  [`docs/final/numbers.tsv`](docs/final/numbers.tsv) 
 ---
 
 ## Deliverables & Objectives
@@ -52,20 +52,21 @@ Species possessing the **CC genome** (and its polyploid combinations **BBCC** an
 
 ### Assembly Selection & Availability
 
-The target set comprises **9 species** across CC, BBCC, and CCDD genome types. The project update indicates that assemblies are now available for all 9 target species.
+All **9 target species** were analysed. The final analyses use the phased **ncomms2024** assemblies (one set, all 9 species, chromosome-named). Six species also have a GCA assembly that was used in the early exploratory work (Oct–Nov 2026).
 
-The repository snapshot used to prepare this README contains accession numbers and analysis records for six species. Accession numbers for the other three species were not present in the supplied repository files, so they are marked below as not recorded in this repository snapshot rather than being guessed.
+| Genome Type | Species | Geographic Distribution | GCA accession (early set) | Final assembly used (ncomms2024) | Size (Mb) | TE (% of assembly) |
+| :--- | :--- | :--- | :--- | :--- | ---: | ---: |
+| **CC** | *Oryza officinalis* | Asia / Africa | `GCA_008326285.1` | `ncomms2024_Oryza_officinalis_CC` | 605.7 | 63.9 |
+| **CC** | *Oryza rhizomatis* | Asia | not used in the early set | `ncomms2024_Oryza_rhizomatis_CC` | 602.0 | 64.3 |
+| **CC** | *Oryza eichingeri* | Africa | not used in the early set | `ncomms2024_Oryza_eichingeri_CC` | 547.0 | 61.7 |
+| **BBCC** | *Oryza minuta* | Asia | `GCA_048166525.1` | `ncomms2024_Oryza_minuta_BBCC` | 1017.9 | 62.9 |
+| **BBCC** | *Oryza malampuzhaensis* | Asia | `GCA_048564985.1` | `ncomms2024_Oryza_malampuzhaensis_BBCC` | 982.3 | 61.8 |
+| **BBCC** | *Oryza punctata* | Africa | not used in the early set | `ncomms2024_Oryza_punctata_BBCC` | 925.4 | 59.8 |
+| **CCDD** | *Oryza alta* | Americas | `GCA_047899615.1` | `ncomms2024_Oryza_alta_CCDD` | 920.3 | 61.1 |
+| **CCDD** | *Oryza latifolia* | Americas | `GCA_048174585.1` | `ncomms2024_Oryza_latifolia_CCDD` | 1058.7 | 64.0 |
+| **CCDD** | *Oryza grandiglumis* | Americas | `GCA_048188845.1` | `ncomms2024_Oryza_grandiglumis_CCDD` | 906.1 | 60.6 |
 
-| Genome Type | Species | Geographic Distribution | Assembly Accession | 
-| :--- | :--- | :--- | :--- |   
-| **CC** | *Oryza eichingeri* | Africa | Not recorded in repository snapshot |   
-| **CC** | *Oryza rhizomatis* | Asia | Not recorded in repository snapshot |  
-| **BBCC** | *Oryza minuta* | Asia | `GCA_048166525.1` |  
-| **BBCC** | *Oryza malampuzhaensis* | Asia | `GCA_048564985.1` |  
-| **BBCC** | *Oryza punctata* | Africa | Not recorded in repository snapshot | 
-| **CCDD** | *Oryza alta* | Americas | `GCA_047899615.1` |  |
-| **CCDD** | *Oryza latifolia* | Americas | `GCA_048174585.1` |  
-| **CCDD** | *Oryza grandiglumis* | Americas | `GCA_048188845.1` |  
+TE % = EDTA-annotated TE bases (union of intervals, overlaps merged) divided by assembly length. Compare numbers only within one assembly set: the early GCA tables (`results/cc_clade_*.tsv`, six species) summed overlaps within each TE class and are not comparable with the final values. The final values are listed in `docs/final/numbers.tsv`.
 
 **Analysis-data scope in this repository snapshot:** the file `Oryza-TE-Analysis-Pipeline/results/cc_clade_genome_annot.tsv` contains six species (*O. officinalis*, *O. minuta*, *O. malampuzhaensis*, *O. alta*, *O. latifolia*, and *O. grandiglumis*). The full-genome TE composition report in the same results directory also reports these six species. Therefore, figures and numerical summaries generated from those files should be read as six-species results; assembly availability for all nine target species does not by itself mean that all nine are already represented in the current analysis tables.
 
@@ -187,14 +188,6 @@ Additional chromosome-level visualizations and exploratory figures are retained 
 ## Figure Gallery
 
 All remaining figures are kept in this supplementary gallery. The five selected main figures above are intentionally not repeated here. PNG files are displayed as compact previews; PDF drafts are linked because GitHub Markdown does not render PDF files as inline images.
-
-### Additional comparative, exploratory, and chromosome-level figures
-
-## Figure Gallery
-
-All remaining figures are kept in this supplementary gallery. The selected main figures are intentionally not repeated here. PNG files are displayed as compact previews; PDF drafts are linked because GitHub Markdown does not render PDF files as inline images.
-
-
 
 <table>
   <tr>
