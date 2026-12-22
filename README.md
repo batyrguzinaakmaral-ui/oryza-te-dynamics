@@ -97,46 +97,42 @@ Wording: "no evidence of enrichment" is not "proof of absence". P-values are per
 
 Figures below are the selected primary visualizations for the main body of this README. They are arranged two per row to keep the page compact while remaining readable.
 
+
+
 <table>
   <tr>
     <td width="50%"><img src="docs/poster/R1_composition.png" alt="TE composition" width="100%"><br><sub>R1. TE composition in nine species</sub></td>
     <td width="50%"><img src="docs/poster/R3_edta_vs_rite.png" alt="EDTA vs RiTE" width="100%"><br><sub>R3. EDTA versus RiTE v2 (<i>O. officinalis</i>)</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/poster/R2_breakpoint_forest.png" alt="Breakpoint forest" width="100%"><br><sub>R2. TE at rearrangement breakpoints, with power</sub></td>
-    <td width="50%"><img src="docs/poster/R4_gene_vicinity_profile.png" alt="Gene vicinity" width="100%"><br><sub>R4. TE next to genes</sub></td>
-  </tr>
-  <tr>
     <td width="50%"><img src="docs/poster/F3_subgenome_composition.png" alt="Subgenome composition" width="100%"><br><sub>F3. Subgenome composition</sub></td>
     <td width="50%"><img src="docs/poster/F2_superfamily_heatmap.png" alt="Superfamily heatmap" width="100%"><br><sub>F2. Superfamily heatmap</sub></td>
   </tr>
   <tr>
- <td width="33%" valign="top"><p align="center"><img src="docs/poster/1_total_domains_per_species_R.png" alt="1 total domains per species R" width="100%"></p><p align="center"><sub>1 total domains per species R</sub></p></td>
-    </td>
-    <td width="50%" valign="top">
-      <p align="center"><strong>TE Density in *Oryza officinalis*</strong></p>
-      <p align="center"><img src="docs/poster/fig_karyotype_officinalis_density.png" alt="TE Density in *Oryza officinalis*" width="100%"></p>
-      <p align="center"><sub>TE density across *O. officinalis* chromosomes in 1 Mb windows.</sub></p>
-    </td>
+    <td width="50%"><img src="docs/poster/F11_te_clustering.png" alt="TE clustering" width="100%"><br><sub>F11. TE clustering along chromosomes</sub></td>
+    <td width="50%"><img src="docs/poster/F7_size_vs_te.png" alt="Size vs TE" width="100%"><br><sub>F7. Genome size and TE content</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <p align="center"><strong>Relative TE Abundance Across CC-Clade Species</strong></p>
-      <p align="center"><img src="docs/poster/1_Relative%20TE%20Abundance%20%28row-standardized%29%20across%20CC-cIade%20Species.png" alt="Relative TE Abundance Across CC-Clade Species" width="100%"></p>
-      <p align="center"><sub>Relative TE abundance (row-standardized) across CC-clade species.</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <p align="center"><strong>Intact TE Element Length Range</strong></p>
-      <p align="center"><img src="docs/poster/3_Intact%20TE%20Element%20Length%20Range%20with%20Annotated%20Values.png" alt="Intact TE Element Length Range" width="100%"></p>
-      <p align="center"><sub>Minimum, median, and maximum intact TE element lengths (bp) for each genome × TE class.</sub></p>
-    </td>
+    <td width="50%"><img src="docs/poster/R2_breakpoint_forest.png" alt="Breakpoint forest" width="100%"><br><sub>R2. TE at rearrangement breakpoints, with power</sub></td>
+    <td width="50%"><img src="docs/poster/F9_chr1_synteny.png" alt="Chromosome 1 synteny" width="100%"><br><sub>F9. Chromosome 1: subgenome mosaic and synteny</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <p align="center"><strong>BUSCO Macro-Synteny</strong></p>
-      <p align="center"><img src="docs/poster/8_BUSCO%20macro-synteny:%20allotetraploids%20vs.%20O.%20officinalis%20%28CC%29.png" alt="BUSCO Macro-Synteny" width="100%"></p>
-      <p align="center"><sub>BUSCO macro-synteny: allotetraploids versus *O. officinalis* (CC).</sub></p>
-    </td>
+    <td width="50%"><img src="docs/poster/R4_gene_vicinity_profile.png" alt="Gene vicinity" width="100%"><br><sub>R4. TE next to genes</sub></td>
+    <td width="50%"><img src="docs/poster/R5_gene_vicinity_subgenomes.png" alt="Gene vicinity by subgenome" width="100%"><br><sub>R5. TE next to genes, by subgenome</sub></td>
+  </tr>
+
+  <!-- Старые фигуры из предыдущей версии Main figures -->
+
+  <tr>
+    <td width="50%"><img src="docs/poster/1_total_domains_per_species_R.png" alt="1 total domains per species R" width="100%"><br><sub>1. Total domains per species (R)</sub></td>
+    <td width="50%"><img src="docs/poster/fig_karyotype_officinalis_density.png" alt="TE density officinalis" width="100%"><br><sub>TE density across <i>O. officinalis</i> chromosomes (1 Mb windows)</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/poster/1_Relative%20TE%20Abundance%20%28row-standardized%29%20across%20CC-cIade%20Species.png" alt="Relative TE abundance" width="100%"><br><sub>Relative TE abundance (row-standardized) across CC-clade species</sub></td>
+    <td width="50%"><img src="docs/poster/3_Intact%20TE%20Element%20Length%20Range%20with%20Annotated%20Values.png" alt="Intact TE length range" width="100%"><br><sub>Intact TE element length range</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/poster/8_BUSCO%20macro-synteny:%20allotetraploids%20vs.%20O.%20officinalis%20%28CC%29.png" alt="BUSCO macro-synteny" width="100%"><br><sub>BUSCO macro-synteny: allotetraploids versus <i>O. officinalis</i> (CC)</sub></td>
     <td width="50%"></td>
   </tr>
 </table>
