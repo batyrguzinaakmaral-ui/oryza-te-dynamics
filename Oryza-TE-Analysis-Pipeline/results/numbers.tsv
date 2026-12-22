@@ -1,0 +1,655 @@
+key	value	unit	source_file	script	note
+alta.pct_all	61.08	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+alta.pct_LTR	36.32	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+alta.pct_DNA	23.78	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+alta.pct_intact	9.2	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	pct_intact = union of EDTA *.intact.gff3 intervals / assembly bp
+alta.assembly_bp	920282889	bp	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+eichingeri.pct_all	61.7	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+eichingeri.pct_LTR	37.99	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+eichingeri.pct_DNA	21.07	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+eichingeri.pct_intact	9.02	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	pct_intact = union of EDTA *.intact.gff3 intervals / assembly bp
+eichingeri.assembly_bp	547032288	bp	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+grandiglumis.pct_all	60.63	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+grandiglumis.pct_LTR	35.28	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+grandiglumis.pct_DNA	24.55	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+grandiglumis.pct_intact	9.36	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	pct_intact = union of EDTA *.intact.gff3 intervals / assembly bp
+grandiglumis.assembly_bp	906130603	bp	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+latifolia.pct_all	63.95	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+latifolia.pct_LTR	43.58	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+latifolia.pct_DNA	19.39	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+latifolia.pct_intact	11.49	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	pct_intact = union of EDTA *.intact.gff3 intervals / assembly bp
+latifolia.assembly_bp	1058665162	bp	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+malampuzhaensis.pct_all	61.76	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+malampuzhaensis.pct_LTR	32.86	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+malampuzhaensis.pct_DNA	28.4	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+malampuzhaensis.pct_intact	7.06	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	pct_intact = union of EDTA *.intact.gff3 intervals / assembly bp
+malampuzhaensis.assembly_bp	982312218	bp	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+minuta.pct_all	62.89	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+minuta.pct_LTR	35.2	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+minuta.pct_DNA	27.06	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+minuta.pct_intact	7.67	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	pct_intact = union of EDTA *.intact.gff3 intervals / assembly bp
+minuta.assembly_bp	1017863677	bp	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+officinalis.pct_all	63.9	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+officinalis.pct_LTR	43.11	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+officinalis.pct_DNA	19.31	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+officinalis.pct_intact	11.01	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	pct_intact = union of EDTA *.intact.gff3 intervals / assembly bp
+officinalis.assembly_bp	605710500	bp	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+punctata.pct_all	59.76	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+punctata.pct_LTR	34.04	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+punctata.pct_DNA	24.41	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+punctata.pct_intact	8.21	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	pct_intact = union of EDTA *.intact.gff3 intervals / assembly bp
+punctata.assembly_bp	925369675	bp	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+rhizomatis.pct_all	64.28	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+rhizomatis.pct_LTR	42.8	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+rhizomatis.pct_DNA	19.75	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+rhizomatis.pct_intact	9.75	% of assembly	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	pct_intact = union of EDTA *.intact.gff3 intervals / assembly bp
+rhizomatis.assembly_bp	602004646	bp	te_atlas_step11_nc/genome_te_totals.tsv	step11_te_density_tracks.py	
+minuta.B-C.all.diff_pp	-2.03	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.4341
+minuta.B-C.LTR.diff_pp	-2.99	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.194
+minuta.B-C.DNA.diff_pp	0.46	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.5142
+malampuzhaensis.B-C.all.diff_pp	-1.13	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.6706
+malampuzhaensis.B-C.LTR.diff_pp	-5.09	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.0338
+malampuzhaensis.B-C.DNA.diff_pp	3.53	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.0005
+punctata.B-C.all.diff_pp	-1.29	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.5228
+punctata.B-C.LTR.diff_pp	-1.63	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.4196
+punctata.B-C.DNA.diff_pp	0.57	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.2108
+alta.C-D.all.diff_pp	-2.26	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.4577
+alta.C-D.LTR.diff_pp	-5.34	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.048
+alta.C-D.DNA.diff_pp	2.91	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.0002
+latifolia.C-D.all.diff_pp	0.68	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.6615
+latifolia.C-D.LTR.diff_pp	-3.07	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.0647
+latifolia.C-D.DNA.diff_pp	3.47	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.0001
+grandiglumis.C-D.all.diff_pp	-0.15	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.9654
+grandiglumis.C-D.LTR.diff_pp	-2.19	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.4906
+grandiglumis.C-D.DNA.diff_pp	2.06	percentage points (first minus second)	te_atlas_step12_nc/subgenome_te_tests.tsv	step12_subgenome_te.py	permutation p=0.017
+Exchange_(subgenome_swaps).All_TE.ratio	1.005	ratio obs/null, n=9	../figs_new/figures/power_breakpoints_nc.tsv	power_breakpoints.py	95% CI 0.872-1.150; MDE 0.838/1.193
+Exchange_(subgenome_swaps).LTR.ratio	1.166	ratio obs/null, n=9	../figs_new/figures/power_breakpoints_nc.tsv	power_breakpoints.py	95% CI 0.785-1.593; MDE 0.635/1.574
+Exchange_(subgenome_swaps).DNA.ratio	0.813	ratio obs/null, n=9	../figs_new/figures/power_breakpoints_nc.tsv	power_breakpoints.py	95% CI 0.678-0.945; MDE 0.811/1.232
+Exchange_(subgenome_swaps).Intact.ratio	0.525	ratio obs/null, n=9	../figs_new/figures/power_breakpoints_nc.tsv	power_breakpoints.py	95% CI 0.261-0.795; MDE 0.491/2.038
+Inversions,_min-genes_40.All_TE.ratio	1.026	ratio obs/null, n=22	../figs_new/figures/power_breakpoints_nc.tsv	power_breakpoints.py	95% CI 0.922-1.121; MDE 0.883/1.132
+Inversions,_min-genes_40.LTR.ratio	1.211	ratio obs/null, n=22	../figs_new/figures/power_breakpoints_nc.tsv	power_breakpoints.py	95% CI 0.986-1.446; MDE 0.784/1.276
+Inversions,_min-genes_40.DNA.ratio	0.768	ratio obs/null, n=22	../figs_new/figures/power_breakpoints_nc.tsv	power_breakpoints.py	95% CI 0.606-0.966; MDE 0.743/1.345
+Inversions,_min-genes_40.Intact.ratio	0.875	ratio obs/null, n=22	../figs_new/figures/power_breakpoints_nc.tsv	power_breakpoints.py	95% CI 0.642-1.115; MDE 0.703/1.422
+Inversions,_min-genes_20.All_TE.ratio	1.024	ratio obs/null, n=52	../figs_new/figures/power_breakpoints_nc.tsv	power_breakpoints.py	95% CI 0.976-1.069; MDE 0.943/1.060
+Inversions,_min-genes_20.LTR.ratio	1.062	ratio obs/null, n=52	../figs_new/figures/power_breakpoints_nc.tsv	power_breakpoints.py	95% CI 0.943-1.181; MDE 0.867/1.154
+Inversions,_min-genes_20.DNA.ratio	0.981	ratio obs/null, n=52	../figs_new/figures/power_breakpoints_nc.tsv	power_breakpoints.py	95% CI 0.860-1.104; MDE 0.855/1.170
+Inversions,_min-genes_20.Intact.ratio	0.85	ratio obs/null, n=52	../figs_new/figures/power_breakpoints_nc.tsv	power_breakpoints.py	95% CI 0.699-1.010; MDE 0.794/1.260
+inversions.mg40.independent_events	22	events	te_atlas_step7_nc_mg40/events_report.txt	step7_cluster_breakpoints.py	34 records
+step18_q1.summary_columns	species class n_chrom n_windows mean_fraction cluster_index_raw p_raw cluster_index_after_gene_density p_after_gene_density spearman_with_gene_density		te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	
+alta.intact_share_of_TE	15.1	% of TE mass	intact_diagnosis.tsv (HPC, 2026-12-11)	diagnose_intact.py	definition D; A (union/assembly) matches pct_intact; ~2% value not reproduced
+eichingeri.intact_share_of_TE	14.6	% of TE mass	intact_diagnosis.tsv (HPC, 2026-12-11)	diagnose_intact.py	definition D; A (union/assembly) matches pct_intact; ~2% value not reproduced
+grandiglumis.intact_share_of_TE	15.4	% of TE mass	intact_diagnosis.tsv (HPC, 2026-12-11)	diagnose_intact.py	definition D; A (union/assembly) matches pct_intact; ~2% value not reproduced
+latifolia.intact_share_of_TE	18.0	% of TE mass	intact_diagnosis.tsv (HPC, 2026-12-11)	diagnose_intact.py	definition D; A (union/assembly) matches pct_intact; ~2% value not reproduced
+malampuzhaensis.intact_share_of_TE	11.4	% of TE mass	intact_diagnosis.tsv (HPC, 2026-12-11)	diagnose_intact.py	definition D; A (union/assembly) matches pct_intact; ~2% value not reproduced
+minuta.intact_share_of_TE	12.2	% of TE mass	intact_diagnosis.tsv (HPC, 2026-12-11)	diagnose_intact.py	definition D; A (union/assembly) matches pct_intact; ~2% value not reproduced
+officinalis.intact_share_of_TE	17.2	% of TE mass	intact_diagnosis.tsv (HPC, 2026-12-11)	diagnose_intact.py	definition D; A (union/assembly) matches pct_intact; ~2% value not reproduced
+punctata.intact_share_of_TE	13.7	% of TE mass	intact_diagnosis.tsv (HPC, 2026-12-11)	diagnose_intact.py	definition D; A (union/assembly) matches pct_intact; ~2% value not reproduced
+rhizomatis.intact_share_of_TE	15.2	% of TE mass	intact_diagnosis.tsv (HPC, 2026-12-11)	diagnose_intact.py	definition D; A (union/assembly) matches pct_intact; ~2% value not reproduced
+alta.all.cluster_index_raw	3.330	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=900
+alta.all.cluster_index_after_gene_density	3.233	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+alta.all.spearman_with_gene_density	-0.877	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+alta.LTR.cluster_index_raw	2.977	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=900
+alta.LTR.cluster_index_after_gene_density	2.639	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+alta.LTR.spearman_with_gene_density	-0.775	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+alta.DNA.cluster_index_raw	1.156	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0340; n_windows=900
+alta.DNA.cluster_index_after_gene_density	1.151	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0539
+alta.DNA.spearman_with_gene_density	0.003	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+alta.intact.cluster_index_raw	1.672	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=900
+alta.intact.cluster_index_after_gene_density	1.461	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+alta.intact.spearman_with_gene_density	-0.450	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+eichingeri.all.cluster_index_raw	2.734	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=538
+eichingeri.all.cluster_index_after_gene_density	2.967	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+eichingeri.all.spearman_with_gene_density	-0.835	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+eichingeri.LTR.cluster_index_raw	2.846	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=538
+eichingeri.LTR.cluster_index_after_gene_density	3.084	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+eichingeri.LTR.spearman_with_gene_density	-0.734	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+eichingeri.DNA.cluster_index_raw	2.290	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=538
+eichingeri.DNA.cluster_index_after_gene_density	2.559	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+eichingeri.DNA.spearman_with_gene_density	-0.113	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+eichingeri.intact.cluster_index_raw	1.301	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0020; n_windows=538
+eichingeri.intact.cluster_index_after_gene_density	1.385	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0050
+eichingeri.intact.spearman_with_gene_density	-0.170	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+grandiglumis.all.cluster_index_raw	3.516	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=894
+grandiglumis.all.cluster_index_after_gene_density	3.137	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+grandiglumis.all.spearman_with_gene_density	-0.883	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+grandiglumis.LTR.cluster_index_raw	3.201	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=894
+grandiglumis.LTR.cluster_index_after_gene_density	2.377	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+grandiglumis.LTR.spearman_with_gene_density	-0.749	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+grandiglumis.DNA.cluster_index_raw	1.488	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=894
+grandiglumis.DNA.cluster_index_after_gene_density	1.516	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+grandiglumis.DNA.spearman_with_gene_density	-0.055	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+grandiglumis.intact.cluster_index_raw	1.823	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=894
+grandiglumis.intact.cluster_index_after_gene_density	1.309	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0060
+grandiglumis.intact.spearman_with_gene_density	-0.454	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+latifolia.all.cluster_index_raw	3.268	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=1047
+latifolia.all.cluster_index_after_gene_density	3.177	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+latifolia.all.spearman_with_gene_density	-0.834	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+latifolia.LTR.cluster_index_raw	3.345	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=1047
+latifolia.LTR.cluster_index_after_gene_density	3.168	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+latifolia.LTR.spearman_with_gene_density	-0.751	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+latifolia.DNA.cluster_index_raw	2.074	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=1047
+latifolia.DNA.cluster_index_after_gene_density	2.910	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+latifolia.DNA.spearman_with_gene_density	0.125	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+latifolia.intact.cluster_index_raw	1.375	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=1047
+latifolia.intact.cluster_index_after_gene_density	1.314	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0030
+latifolia.intact.spearman_with_gene_density	-0.341	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+malampuzhaensis.all.cluster_index_raw	2.999	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=970
+malampuzhaensis.all.cluster_index_after_gene_density	3.109	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+malampuzhaensis.all.spearman_with_gene_density	-0.853	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+malampuzhaensis.LTR.cluster_index_raw	2.664	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=970
+malampuzhaensis.LTR.cluster_index_after_gene_density	2.441	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+malampuzhaensis.LTR.spearman_with_gene_density	-0.634	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+malampuzhaensis.DNA.cluster_index_raw	1.944	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=970
+malampuzhaensis.DNA.cluster_index_after_gene_density	2.150	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+malampuzhaensis.DNA.spearman_with_gene_density	-0.157	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+malampuzhaensis.intact.cluster_index_raw	1.272	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0030; n_windows=970
+malampuzhaensis.intact.cluster_index_after_gene_density	1.318	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0020
+malampuzhaensis.intact.spearman_with_gene_density	0.007	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+minuta.all.cluster_index_raw	3.084	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=1003
+minuta.all.cluster_index_after_gene_density	2.954	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+minuta.all.spearman_with_gene_density	-0.847	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+minuta.LTR.cluster_index_raw	2.371	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=1003
+minuta.LTR.cluster_index_after_gene_density	1.937	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+minuta.LTR.spearman_with_gene_density	-0.648	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+minuta.DNA.cluster_index_raw	1.347	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=1003
+minuta.DNA.cluster_index_after_gene_density	1.175	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0360
+minuta.DNA.spearman_with_gene_density	-0.218	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+minuta.intact.cluster_index_raw	0.972	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.6204; n_windows=1003
+minuta.intact.cluster_index_after_gene_density	0.936	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.7263
+minuta.intact.spearman_with_gene_density	-0.164	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+officinalis.all.cluster_index_raw	2.475	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=589
+officinalis.all.cluster_index_after_gene_density	2.712	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+officinalis.all.spearman_with_gene_density	-0.820	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+officinalis.LTR.cluster_index_raw	2.467	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=589
+officinalis.LTR.cluster_index_after_gene_density	2.631	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+officinalis.LTR.spearman_with_gene_density	-0.677	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+officinalis.DNA.cluster_index_raw	2.289	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=589
+officinalis.DNA.cluster_index_after_gene_density	2.443	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+officinalis.DNA.spearman_with_gene_density	-0.145	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+officinalis.intact.cluster_index_raw	1.093	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.1918; n_windows=589
+officinalis.intact.cluster_index_after_gene_density	1.155	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0909
+officinalis.intact.spearman_with_gene_density	-0.081	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+punctata.all.cluster_index_raw	3.008	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=912
+punctata.all.cluster_index_after_gene_density	2.916	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+punctata.all.spearman_with_gene_density	-0.845	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+punctata.LTR.cluster_index_raw	3.165	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=912
+punctata.LTR.cluster_index_after_gene_density	2.919	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+punctata.LTR.spearman_with_gene_density	-0.772	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+punctata.DNA.cluster_index_raw	1.759	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=912
+punctata.DNA.cluster_index_after_gene_density	1.950	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+punctata.DNA.spearman_with_gene_density	-0.041	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+punctata.intact.cluster_index_raw	1.115	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0589; n_windows=912
+punctata.intact.cluster_index_after_gene_density	1.115	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.1379
+punctata.intact.spearman_with_gene_density	-0.282	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+rhizomatis.all.cluster_index_raw	2.365	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=595
+rhizomatis.all.cluster_index_after_gene_density	2.412	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+rhizomatis.all.spearman_with_gene_density	-0.827	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+rhizomatis.LTR.cluster_index_raw	2.150	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=595
+rhizomatis.LTR.cluster_index_after_gene_density	2.219	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+rhizomatis.LTR.spearman_with_gene_density	-0.725	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+rhizomatis.DNA.cluster_index_raw	2.061	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010; n_windows=595
+rhizomatis.DNA.cluster_index_after_gene_density	2.114	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0010
+rhizomatis.DNA.spearman_with_gene_density	-0.079	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+rhizomatis.intact.cluster_index_raw	1.156	obs/shuffle null (1=random)	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.0659; n_windows=595
+rhizomatis.intact.cluster_index_after_gene_density	1.148	obs/null after removing gene density	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	p=0.1209
+rhizomatis.intact.spearman_with_gene_density	-0.192	Spearman rho	te_atlas_step18_nc/distribution_windows_summary.tsv	step18_te_distribution.py	windows autocorrelated: no p reported
+alta.sparse.mean_TE_fraction	0.407	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+alta.sparse.mean_busco_genes_per_Mb	25.16	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+alta.sparse.mean_distance_to_chrom_end_pct	13.8	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+alta.sparse.LTR_over_DNA	0.83	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+alta.sparse.intact_share_of_TE	0.166	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+alta.middle.mean_TE_fraction	0.597	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+alta.middle.mean_busco_genes_per_Mb	10.20	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+alta.middle.mean_distance_to_chrom_end_pct	25.7	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+alta.middle.LTR_over_DNA	1.35	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+alta.middle.intact_share_of_TE	0.153	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+alta.dense.mean_TE_fraction	0.844	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+alta.dense.mean_busco_genes_per_Mb	2.15	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+alta.dense.mean_distance_to_chrom_end_pct	36.2	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+alta.dense.LTR_over_DNA	2.59	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+alta.dense.intact_share_of_TE	0.140	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+eichingeri.sparse.mean_TE_fraction	0.431	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+eichingeri.sparse.mean_busco_genes_per_Mb	23.60	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+eichingeri.sparse.mean_distance_to_chrom_end_pct	14.1	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+eichingeri.sparse.LTR_over_DNA	1.08	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+eichingeri.sparse.intact_share_of_TE	0.177	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+eichingeri.middle.mean_TE_fraction	0.603	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+eichingeri.middle.mean_busco_genes_per_Mb	9.57	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+eichingeri.middle.mean_distance_to_chrom_end_pct	26.9	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+eichingeri.middle.LTR_over_DNA	1.44	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+eichingeri.middle.intact_share_of_TE	0.155	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+eichingeri.dense.mean_TE_fraction	0.819	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+eichingeri.dense.mean_busco_genes_per_Mb	2.47	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+eichingeri.dense.mean_distance_to_chrom_end_pct	33.4	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+eichingeri.dense.LTR_over_DNA	3.57	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+eichingeri.dense.intact_share_of_TE	0.120	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+grandiglumis.sparse.mean_TE_fraction	0.389	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+grandiglumis.sparse.mean_busco_genes_per_Mb	26.21	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+grandiglumis.sparse.mean_distance_to_chrom_end_pct	11.8	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+grandiglumis.sparse.LTR_over_DNA	0.77	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+grandiglumis.sparse.intact_share_of_TE	0.173	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+grandiglumis.middle.mean_TE_fraction	0.594	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+grandiglumis.middle.mean_busco_genes_per_Mb	10.15	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+grandiglumis.middle.mean_distance_to_chrom_end_pct	26.5	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+grandiglumis.middle.LTR_over_DNA	1.34	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+grandiglumis.middle.intact_share_of_TE	0.157	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+grandiglumis.dense.mean_TE_fraction	0.857	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+grandiglumis.dense.mean_busco_genes_per_Mb	2.24	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+grandiglumis.dense.mean_distance_to_chrom_end_pct	36.4	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+grandiglumis.dense.LTR_over_DNA	2.16	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+grandiglumis.dense.intact_share_of_TE	0.140	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+latifolia.sparse.mean_TE_fraction	0.466	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+latifolia.sparse.mean_busco_genes_per_Mb	21.54	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+latifolia.sparse.mean_distance_to_chrom_end_pct	15.1	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+latifolia.sparse.LTR_over_DNA	1.32	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+latifolia.sparse.intact_share_of_TE	0.197	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+latifolia.middle.mean_TE_fraction	0.634	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+latifolia.middle.mean_busco_genes_per_Mb	9.28	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+latifolia.middle.mean_distance_to_chrom_end_pct	25.6	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+latifolia.middle.LTR_over_DNA	1.88	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+latifolia.middle.intact_share_of_TE	0.181	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+latifolia.dense.mean_TE_fraction	0.825	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+latifolia.dense.mean_busco_genes_per_Mb	2.55	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+latifolia.dense.mean_distance_to_chrom_end_pct	34.8	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+latifolia.dense.LTR_over_DNA	4.53	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+latifolia.dense.intact_share_of_TE	0.164	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+malampuzhaensis.sparse.mean_TE_fraction	0.443	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+malampuzhaensis.sparse.mean_busco_genes_per_Mb	23.50	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+malampuzhaensis.sparse.mean_distance_to_chrom_end_pct	13.7	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+malampuzhaensis.sparse.LTR_over_DNA	0.74	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+malampuzhaensis.sparse.intact_share_of_TE	0.153	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+malampuzhaensis.middle.mean_TE_fraction	0.607	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+malampuzhaensis.middle.mean_busco_genes_per_Mb	9.81	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+malampuzhaensis.middle.mean_distance_to_chrom_end_pct	26.9	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+malampuzhaensis.middle.LTR_over_DNA	1.14	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+malampuzhaensis.middle.intact_share_of_TE	0.124	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+malampuzhaensis.dense.mean_TE_fraction	0.819	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+malampuzhaensis.dense.mean_busco_genes_per_Mb	2.67	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+malampuzhaensis.dense.mean_distance_to_chrom_end_pct	33.6	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+malampuzhaensis.dense.LTR_over_DNA	1.51	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+malampuzhaensis.dense.intact_share_of_TE	0.079	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+minuta.sparse.mean_TE_fraction	0.450	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+minuta.sparse.mean_busco_genes_per_Mb	22.21	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+minuta.sparse.mean_distance_to_chrom_end_pct	13.8	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+minuta.sparse.LTR_over_DNA	0.84	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+minuta.sparse.intact_share_of_TE	0.145	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+minuta.middle.mean_TE_fraction	0.620	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+minuta.middle.mean_busco_genes_per_Mb	9.63	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+minuta.middle.mean_distance_to_chrom_end_pct	26.5	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+minuta.middle.LTR_over_DNA	1.27	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+minuta.middle.intact_share_of_TE	0.129	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+minuta.dense.mean_TE_fraction	0.831	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+minuta.dense.mean_busco_genes_per_Mb	2.44	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+minuta.dense.mean_distance_to_chrom_end_pct	34.6	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+minuta.dense.LTR_over_DNA	1.71	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+minuta.dense.intact_share_of_TE	0.098	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+officinalis.sparse.mean_TE_fraction	0.488	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+officinalis.sparse.mean_busco_genes_per_Mb	19.97	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+officinalis.sparse.mean_distance_to_chrom_end_pct	17.0	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+officinalis.sparse.LTR_over_DNA	1.58	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+officinalis.sparse.intact_share_of_TE	0.201	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+officinalis.middle.mean_TE_fraction	0.629	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+officinalis.middle.mean_busco_genes_per_Mb	8.94	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+officinalis.middle.mean_distance_to_chrom_end_pct	26.9	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+officinalis.middle.LTR_over_DNA	1.86	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+officinalis.middle.intact_share_of_TE	0.179	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+officinalis.dense.mean_TE_fraction	0.809	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+officinalis.dense.mean_busco_genes_per_Mb	2.58	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+officinalis.dense.mean_distance_to_chrom_end_pct	30.1	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+officinalis.dense.LTR_over_DNA	3.80	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+officinalis.dense.intact_share_of_TE	0.143	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+punctata.sparse.mean_TE_fraction	0.409	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+punctata.sparse.mean_busco_genes_per_Mb	24.86	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+punctata.sparse.mean_distance_to_chrom_end_pct	12.6	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+punctata.sparse.LTR_over_DNA	0.71	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+punctata.sparse.intact_share_of_TE	0.160	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+punctata.middle.mean_TE_fraction	0.591	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+punctata.middle.mean_busco_genes_per_Mb	10.62	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+punctata.middle.mean_distance_to_chrom_end_pct	26.6	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+punctata.middle.LTR_over_DNA	1.15	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+punctata.middle.intact_share_of_TE	0.145	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+punctata.dense.mean_TE_fraction	0.808	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+punctata.dense.mean_busco_genes_per_Mb	2.88	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+punctata.dense.mean_distance_to_chrom_end_pct	35.7	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+punctata.dense.LTR_over_DNA	2.76	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+punctata.dense.intact_share_of_TE	0.114	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+rhizomatis.sparse.mean_TE_fraction	0.477	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+rhizomatis.sparse.mean_busco_genes_per_Mb	21.21	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+rhizomatis.sparse.mean_distance_to_chrom_end_pct	15.6	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+rhizomatis.sparse.LTR_over_DNA	1.45	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+rhizomatis.sparse.intact_share_of_TE	0.179	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: sparse (bottom quartile)
+rhizomatis.middle.mean_TE_fraction	0.633	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+rhizomatis.middle.mean_busco_genes_per_Mb	8.50	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+rhizomatis.middle.mean_distance_to_chrom_end_pct	26.6	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+rhizomatis.middle.LTR_over_DNA	1.81	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+rhizomatis.middle.intact_share_of_TE	0.156	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: middle
+rhizomatis.dense.mean_TE_fraction	0.824	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+rhizomatis.dense.mean_busco_genes_per_Mb	2.45	BUSCO genes/Mb	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+rhizomatis.dense.mean_distance_to_chrom_end_pct	32.3	% of chromosome length	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+rhizomatis.dense.LTR_over_DNA	3.87	ratio	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+rhizomatis.dense.intact_share_of_TE	0.130	fraction	te_atlas_step18_nc/distribution_dense_vs_sparse.tsv	step18_te_distribution.py	window group: dense (top quartile)
+benchmark_chr09.EDTA_TE_all	56.537	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.RiTE_TE_all	66.289	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.EDTA_LTR	35.315	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.RiTE_LTR	42.95	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.EDTA_DNA	13.998	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.EDTA_Helitron	4.364	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.EDTA_MITE	0.561	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.EDTA_LINE	0.322	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.RiTE_DNA	17.894	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.RiTE_MITE	3.765	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.RiTE_LINE	1.027	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.RiTE_SINE	0.229	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.EDTA_intact	7.337	% of chromosome (union)	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.overlap_in_both	54.001	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.overlap_EDTA_only	2.537	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.overlap_RiTE_only	12.288	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.overlap_jaccard	0.7846	bp ratio	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.share_of_EDTA_TE_also_in_RiTE	95.51	%	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.share_of_RiTE_TE_also_in_EDTA	81.46	%	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_chr09.EDTA_LTR_in_RiTE_LTR	34.311	% of chromosome	edta_vs_rite_chr09_summary.tsv (HPC, 2026-12-12)	edta_vs_rite_chr09.py	Ooff_Chr09 (36,422,131 bp), EDTA container 2.2.2 (banner v2.2.2), single-chromosome run; RiTE v2 O_officinalis rmsk tracks; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.EDTA_TE_pct	62.755	% of genome	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.RiTE_TE_pct	63.458	% of genome	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.both_pct	58.071	% of genome	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.EDTA_only_pct	4.685	% of genome	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.RiTE_only_pct	5.387	% of genome	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.jaccard	0.8522	bp ratio	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.EDTA_in_RiTE_pct	92.54	%	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.RiTE_in_EDTA_pct	91.51	%	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.EDTA_LTR_pct	39.917	% of genome	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.RiTE_LTR_pct	40.71	% of genome	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.EDTA_DNAall_pct	22.264	% of genome (DNA+MITE+Helitron)	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.RiTE_DNAall_pct	21.044	% of genome (DNA+MITE)	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.EDTA_intact_pct	1.954	% of genome (union of intact.gff3 intervals with Classification)	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.jaccard_range_per_chromosome	0.841-0.865	bp ratio	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.Chr09.EDTA_TE_pct_wholegenome_run	64.806	% of chromosome	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+benchmark_genome_officinalis.Chr09.EDTA_intact_pct_wholegenome_run	1.651	% of chromosome	officinalis_edta_vs_rite.tsv (HPC, 2026-12-12)	edta_vs_rite_genome.py	O. officinalis, RiTE v2 assembly 577,986,400 bp; EDTA v2.3 whole-genome run edta/rv2_Oryza_officinalis_CC; RiTE rmsk bigBed; aggregate only; export to be confirmed with Dario
+intact.note	intact fraction depends on run/assembly		edta/rv2_Oryza_officinalis_CC vs edta/ncomms2024_Oryza_officinalis_CC	diagnose_intact.py; edta_vs_rite_genome.py	same species, EDTA v2.3: 1.95% (rv2 assembly) vs 11.01% (ncomms2024 assembly); Chr09 single-chromosome run (v2.2.2) 7.34%; compare intact only within one assembly set
+q3.alta.all.up.rel_0_2kb_over_10_50kb	0.676	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.alta.all.down.rel_0_2kb_over_10_50kb	0.467	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.alta.LTR.up.rel_0_2kb_over_10_50kb	0.259	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.alta.LTR.down.rel_0_2kb_over_10_50kb	0.156	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.alta.DNA.up.rel_0_2kb_over_10_50kb	1.114	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.alta.DNA.down.rel_0_2kb_over_10_50kb	0.774	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.alta.Helitron.up.rel_0_2kb_over_10_50kb	1.144	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.alta.Helitron.down.rel_0_2kb_over_10_50kb	0.891	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.eichingeri.all.up.rel_0_2kb_over_10_50kb	0.631	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.eichingeri.all.down.rel_0_2kb_over_10_50kb	0.423	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.eichingeri.LTR.up.rel_0_2kb_over_10_50kb	0.207	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.eichingeri.LTR.down.rel_0_2kb_over_10_50kb	0.117	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.eichingeri.DNA.up.rel_0_2kb_over_10_50kb	1.136	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.eichingeri.DNA.down.rel_0_2kb_over_10_50kb	0.784	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.eichingeri.Helitron.up.rel_0_2kb_over_10_50kb	1.290	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.eichingeri.Helitron.down.rel_0_2kb_over_10_50kb	0.915	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.grandiglumis.all.up.rel_0_2kb_over_10_50kb	0.701	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.grandiglumis.all.down.rel_0_2kb_over_10_50kb	0.487	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.grandiglumis.LTR.up.rel_0_2kb_over_10_50kb	0.284	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.grandiglumis.LTR.down.rel_0_2kb_over_10_50kb	0.177	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.grandiglumis.DNA.up.rel_0_2kb_over_10_50kb	1.120	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.grandiglumis.DNA.down.rel_0_2kb_over_10_50kb	0.786	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.grandiglumis.Helitron.up.rel_0_2kb_over_10_50kb	1.113	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.grandiglumis.Helitron.down.rel_0_2kb_over_10_50kb	0.857	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.latifolia.all.up.rel_0_2kb_over_10_50kb	0.601	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.latifolia.all.down.rel_0_2kb_over_10_50kb	0.421	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.latifolia.LTR.up.rel_0_2kb_over_10_50kb	0.229	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.latifolia.LTR.down.rel_0_2kb_over_10_50kb	0.138	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.latifolia.DNA.up.rel_0_2kb_over_10_50kb	1.137	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.latifolia.DNA.down.rel_0_2kb_over_10_50kb	0.816	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.latifolia.Helitron.up.rel_0_2kb_over_10_50kb	1.193	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.latifolia.Helitron.down.rel_0_2kb_over_10_50kb	0.918	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.malampuzhaensis.all.up.rel_0_2kb_over_10_50kb	0.679	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.malampuzhaensis.all.down.rel_0_2kb_over_10_50kb	0.470	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.malampuzhaensis.LTR.up.rel_0_2kb_over_10_50kb	0.236	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.malampuzhaensis.LTR.down.rel_0_2kb_over_10_50kb	0.150	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.malampuzhaensis.DNA.up.rel_0_2kb_over_10_50kb	1.095	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.malampuzhaensis.DNA.down.rel_0_2kb_over_10_50kb	0.738	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.malampuzhaensis.Helitron.up.rel_0_2kb_over_10_50kb	1.080	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.malampuzhaensis.Helitron.down.rel_0_2kb_over_10_50kb	0.838	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.minuta.all.up.rel_0_2kb_over_10_50kb	0.665	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.minuta.all.down.rel_0_2kb_over_10_50kb	0.449	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.minuta.LTR.up.rel_0_2kb_over_10_50kb	0.211	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.minuta.LTR.down.rel_0_2kb_over_10_50kb	0.139	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.minuta.DNA.up.rel_0_2kb_over_10_50kb	1.140	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.minuta.DNA.down.rel_0_2kb_over_10_50kb	0.751	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.minuta.Helitron.up.rel_0_2kb_over_10_50kb	1.204	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.minuta.Helitron.down.rel_0_2kb_over_10_50kb	0.934	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.officinalis.all.up.rel_0_2kb_over_10_50kb	0.563	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.officinalis.all.down.rel_0_2kb_over_10_50kb	0.378	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.officinalis.LTR.up.rel_0_2kb_over_10_50kb	0.194	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.officinalis.LTR.down.rel_0_2kb_over_10_50kb	0.115	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.officinalis.DNA.up.rel_0_2kb_over_10_50kb	1.179	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.officinalis.DNA.down.rel_0_2kb_over_10_50kb	0.794	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.officinalis.Helitron.up.rel_0_2kb_over_10_50kb	1.398	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.officinalis.Helitron.down.rel_0_2kb_over_10_50kb	1.010	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.punctata.all.up.rel_0_2kb_over_10_50kb	0.696	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.punctata.all.down.rel_0_2kb_over_10_50kb	0.485	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.punctata.LTR.up.rel_0_2kb_over_10_50kb	0.243	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.punctata.LTR.down.rel_0_2kb_over_10_50kb	0.144	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.punctata.DNA.up.rel_0_2kb_over_10_50kb	1.080	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.punctata.DNA.down.rel_0_2kb_over_10_50kb	0.764	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.punctata.Helitron.up.rel_0_2kb_over_10_50kb	0.997	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.punctata.Helitron.down.rel_0_2kb_over_10_50kb	0.835	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.rhizomatis.all.up.rel_0_2kb_over_10_50kb	0.594	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.rhizomatis.all.down.rel_0_2kb_over_10_50kb	0.389	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.rhizomatis.LTR.up.rel_0_2kb_over_10_50kb	0.220	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.rhizomatis.LTR.down.rel_0_2kb_over_10_50kb	0.111	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.rhizomatis.DNA.up.rel_0_2kb_over_10_50kb	1.153	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.rhizomatis.DNA.down.rel_0_2kb_over_10_50kb	0.784	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.rhizomatis.Helitron.up.rel_0_2kb_over_10_50kb	1.339	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3.rhizomatis.Helitron.down.rel_0_2kb_over_10_50kb	0.934	ratio	step18_q3_20261213/results/gene_vicinity_vs_null.tsv	step18_gene_vicinity.py	ratio_obs_null(0-2kb)/ratio_obs_null(10-50kb), all genes, no CI
+q3sf.rhizomatis.CACTA.down.ratio_0_2kb	0.255	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.CACTA.up.ratio_0_2kb	0.336	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.Copia.down.ratio_0_2kb	0.167	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.Copia.up.ratio_0_2kb	0.235	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.DNA.down.ratio_0_2kb	0.801	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.DNA.up.ratio_0_2kb	1.140	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.Gypsy.down.ratio_0_2kb	0.054	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.Gypsy.up.ratio_0_2kb	0.123	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.Helitron.down.ratio_0_2kb	1.040	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.Helitron.up.ratio_0_2kb	1.411	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.LINE.down.ratio_0_2kb	0.509	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.LINE.up.ratio_0_2kb	0.755	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.LTR.down.ratio_0_2kb	0.082	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.LTR.up.ratio_0_2kb	0.163	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.Mutator.down.ratio_0_2kb	0.807	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.Mutator.up.ratio_0_2kb	1.349	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.PIF.down.ratio_0_2kb	1.335	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.PIF.up.ratio_0_2kb	1.941	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.Tc1Mariner.down.ratio_0_2kb	1.246	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.Tc1Mariner.up.ratio_0_2kb	1.701	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.all.down.ratio_0_2kb	0.320	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.all.up.ratio_0_2kb	0.485	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.hAT.down.ratio_0_2kb	0.765	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.rhizomatis.hAT.up.ratio_0_2kb	1.199	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.CACTA.down.ratio_0_2kb	0.245	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.CACTA.up.ratio_0_2kb	0.320	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.Copia.down.ratio_0_2kb	0.169	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.Copia.up.ratio_0_2kb	0.238	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.DNA.down.ratio_0_2kb	0.783	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.DNA.up.ratio_0_2kb	1.123	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.Gypsy.down.ratio_0_2kb	0.074	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.Gypsy.up.ratio_0_2kb	0.141	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.Helitron.down.ratio_0_2kb	1.036	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.Helitron.up.ratio_0_2kb	1.400	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.LINE.down.ratio_0_2kb	0.377	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.LINE.up.ratio_0_2kb	0.525	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.LTR.down.ratio_0_2kb	0.083	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.LTR.up.ratio_0_2kb	0.150	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.Mutator.down.ratio_0_2kb	0.589	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.Mutator.up.ratio_0_2kb	1.117	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.PIF.down.ratio_0_2kb	0.858	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.PIF.up.ratio_0_2kb	1.229	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.Tc1Mariner.down.ratio_0_2kb	1.517	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.Tc1Mariner.up.ratio_0_2kb	1.930	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.all.down.ratio_0_2kb	0.341	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.all.up.ratio_0_2kb	0.508	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.hAT.down.ratio_0_2kb	0.744	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.eichingeri.hAT.up.ratio_0_2kb	1.324	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.CACTA.down.ratio_0_2kb	0.253	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.CACTA.up.ratio_0_2kb	0.342	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.Copia.down.ratio_0_2kb	0.207	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.Copia.up.ratio_0_2kb	0.323	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.DNA.down.ratio_0_2kb	0.781	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.DNA.up.ratio_0_2kb	1.176	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.Gypsy.down.ratio_0_2kb	0.051	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.Gypsy.up.ratio_0_2kb	0.092	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.Helitron.down.ratio_0_2kb	1.117	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.Helitron.up.ratio_0_2kb	1.479	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.LINE.down.ratio_0_2kb	0.876	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.LINE.up.ratio_0_2kb	0.916	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.LTR.down.ratio_0_2kb	0.087	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.LTR.up.ratio_0_2kb	0.149	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.Mutator.down.ratio_0_2kb	0.600	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.Mutator.up.ratio_0_2kb	1.247	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.PIF.down.ratio_0_2kb	0.812	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.PIF.up.ratio_0_2kb	1.281	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.Tc1Mariner.down.ratio_0_2kb	1.474	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.Tc1Mariner.up.ratio_0_2kb	1.881	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.all.down.ratio_0_2kb	0.312	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.all.up.ratio_0_2kb	0.471	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.hAT.down.ratio_0_2kb	0.845	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.officinalis.hAT.up.ratio_0_2kb	1.593	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.CACTA.down.ratio_0_2kb	0.255	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.CACTA.up.ratio_0_2kb	0.337	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.Copia.down.ratio_0_2kb	0.180	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.Copia.up.ratio_0_2kb	0.192	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.DNA.down.ratio_0_2kb	0.685	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.DNA.up.ratio_0_2kb	1.026	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.Gypsy.down.ratio_0_2kb	0.067	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.Gypsy.up.ratio_0_2kb	0.119	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.Helitron.down.ratio_0_2kb	0.864	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.Helitron.up.ratio_0_2kb	1.153	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.LINE.down.ratio_0_2kb	0.685	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.LINE.up.ratio_0_2kb	0.571	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.LTR.down.ratio_0_2kb	0.101	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.LTR.up.ratio_0_2kb	0.162	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.Mutator.down.ratio_0_2kb	0.565	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.Mutator.up.ratio_0_2kb	1.174	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.PIF.down.ratio_0_2kb	0.752	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.PIF.up.ratio_0_2kb	1.198	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.Tc1Mariner.down.ratio_0_2kb	1.048	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.Tc1Mariner.up.ratio_0_2kb	1.336	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.all.down.ratio_0_2kb	0.367	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.all.up.ratio_0_2kb	0.550	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.hAT.down.ratio_0_2kb	0.591	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.minuta.hAT.up.ratio_0_2kb	1.401	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.CACTA.down.ratio_0_2kb	0.289	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.CACTA.up.ratio_0_2kb	0.365	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.Copia.down.ratio_0_2kb	0.191	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.Copia.up.ratio_0_2kb	0.215	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.DNA.down.ratio_0_2kb	0.684	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.DNA.up.ratio_0_2kb	0.988	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.Gypsy.down.ratio_0_2kb	0.071	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.Gypsy.up.ratio_0_2kb	0.133	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.Helitron.down.ratio_0_2kb	0.745	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.Helitron.up.ratio_0_2kb	0.924	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.LINE.down.ratio_0_2kb	0.632	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.LINE.up.ratio_0_2kb	0.604	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.LTR.down.ratio_0_2kb	0.109	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.LTR.up.ratio_0_2kb	0.179	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.Mutator.down.ratio_0_2kb	0.706	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.Mutator.up.ratio_0_2kb	1.441	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.PIF.down.ratio_0_2kb	0.654	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.PIF.up.ratio_0_2kb	1.119	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.Tc1Mariner.down.ratio_0_2kb	1.214	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.Tc1Mariner.up.ratio_0_2kb	1.609	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.all.down.ratio_0_2kb	0.386	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.all.up.ratio_0_2kb	0.564	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.hAT.down.ratio_0_2kb	0.683	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.malampuzhaensis.hAT.up.ratio_0_2kb	1.401	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.CACTA.down.ratio_0_2kb	0.292	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.CACTA.up.ratio_0_2kb	0.397	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.Copia.down.ratio_0_2kb	0.163	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.Copia.up.ratio_0_2kb	0.181	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.DNA.down.ratio_0_2kb	0.760	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.DNA.up.ratio_0_2kb	1.062	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.Gypsy.down.ratio_0_2kb	0.076	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.Gypsy.up.ratio_0_2kb	0.142	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.Helitron.down.ratio_0_2kb	0.866	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.Helitron.up.ratio_0_2kb	1.019	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.LINE.down.ratio_0_2kb	0.930	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.LINE.up.ratio_0_2kb	1.351	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.LTR.down.ratio_0_2kb	0.094	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.LTR.up.ratio_0_2kb	0.165	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.Mutator.down.ratio_0_2kb	0.718	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.Mutator.up.ratio_0_2kb	1.403	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.PIF.down.ratio_0_2kb	0.960	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.PIF.up.ratio_0_2kb	1.419	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.Tc1Mariner.down.ratio_0_2kb	1.135	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.Tc1Mariner.up.ratio_0_2kb	1.535	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.all.down.ratio_0_2kb	0.390	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.all.up.ratio_0_2kb	0.567	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.hAT.down.ratio_0_2kb	0.745	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.punctata.hAT.up.ratio_0_2kb	1.474	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.CACTA.down.ratio_0_2kb	0.269	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.CACTA.up.ratio_0_2kb	0.332	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.Copia.down.ratio_0_2kb	0.260	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.Copia.up.ratio_0_2kb	0.239	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.DNA.down.ratio_0_2kb	0.745	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.DNA.up.ratio_0_2kb	1.071	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.Gypsy.down.ratio_0_2kb	0.065	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.Gypsy.up.ratio_0_2kb	0.128	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.Helitron.down.ratio_0_2kb	1.012	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.Helitron.up.ratio_0_2kb	1.301	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.LINE.down.ratio_0_2kb	0.559	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.LINE.up.ratio_0_2kb	0.578	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.LTR.down.ratio_0_2kb	0.107	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.LTR.up.ratio_0_2kb	0.181	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.Mutator.down.ratio_0_2kb	0.456	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.Mutator.up.ratio_0_2kb	0.886	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.PIF.down.ratio_0_2kb	1.177	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.PIF.up.ratio_0_2kb	1.860	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.Tc1Mariner.down.ratio_0_2kb	1.339	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.Tc1Mariner.up.ratio_0_2kb	1.726	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.all.down.ratio_0_2kb	0.372	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.all.up.ratio_0_2kb	0.547	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.hAT.down.ratio_0_2kb	0.671	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.alta.hAT.up.ratio_0_2kb	1.396	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.CACTA.down.ratio_0_2kb	0.297	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.CACTA.up.ratio_0_2kb	0.397	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.Copia.down.ratio_0_2kb	0.204	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.Copia.up.ratio_0_2kb	0.220	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.DNA.down.ratio_0_2kb	0.866	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.DNA.up.ratio_0_2kb	1.187	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.Gypsy.down.ratio_0_2kb	0.061	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.Gypsy.up.ratio_0_2kb	0.118	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.Helitron.down.ratio_0_2kb	1.040	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.Helitron.up.ratio_0_2kb	1.335	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.LINE.down.ratio_0_2kb	0.457	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.LINE.up.ratio_0_2kb	0.621	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.LTR.down.ratio_0_2kb	0.096	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.LTR.up.ratio_0_2kb	0.164	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.Mutator.down.ratio_0_2kb	0.865	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.Mutator.up.ratio_0_2kb	1.557	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.PIF.down.ratio_0_2kb	1.559	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.PIF.up.ratio_0_2kb	1.942	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.Tc1Mariner.down.ratio_0_2kb	1.455	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.Tc1Mariner.up.ratio_0_2kb	1.656	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.all.down.ratio_0_2kb	0.341	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.all.up.ratio_0_2kb	0.491	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.hAT.down.ratio_0_2kb	0.820	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.latifolia.hAT.up.ratio_0_2kb	1.567	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.CACTA.down.ratio_0_2kb	0.308	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.CACTA.up.ratio_0_2kb	0.378	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.Copia.down.ratio_0_2kb	0.204	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.Copia.up.ratio_0_2kb	0.224	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.DNA.down.ratio_0_2kb	0.736	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.DNA.up.ratio_0_2kb	1.041	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.Gypsy.down.ratio_0_2kb	0.088	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.Gypsy.up.ratio_0_2kb	0.164	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.Helitron.down.ratio_0_2kb	0.976	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.Helitron.up.ratio_0_2kb	1.257	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.LINE.down.ratio_0_2kb	0.465	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.LINE.up.ratio_0_2kb	0.546	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.LTR.down.ratio_0_2kb	0.119	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.LTR.up.ratio_0_2kb	0.194	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.Mutator.down.ratio_0_2kb	0.455	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.Mutator.up.ratio_0_2kb	0.823	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.PIF.down.ratio_0_2kb	1.027	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.PIF.up.ratio_0_2kb	1.476	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.Tc1Mariner.down.ratio_0_2kb	1.363	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.Tc1Mariner.up.ratio_0_2kb	1.605	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.all.down.ratio_0_2kb	0.382	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.all.up.ratio_0_2kb	0.553	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.hAT.down.ratio_0_2kb	0.720	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
+q3sf.grandiglumis.hAT.up.ratio_0_2kb	1.724	ratio	step18_q3_20261213/results_superfamilies/gene_vicinity_vs_null.tsv	step18_gene_vicinity_sf.py	obs/random control, all genes
