@@ -6,7 +6,7 @@ This repository contains the bioinformatic pipeline, data analysis scripts, and 
 
 The project aims to assess TE abundance, superfamily composition, and evolutionary dynamics (expansions/contractions), test and validate the **RiTE database**, and correlate TE distribution with large-scale structural variations (inversions and genome rearrangements).
 
-Every number in the report, with source file and script  [/https://github.com/batyrguzinaakmaral-ui/oryza-te-dynamics/blob/main/Oryza-TE-Analysis-Pipeline/results/numbers.tsv) ]
+Every number in the report, with source file and script  [numbers.tsv](https://github.com/batyrguzinaakmaral-ui/oryza-te-dynamics/blob/main/Oryza-TE-Analysis-Pipeline/results/numbers.tsv)
 ---
 
 ## Deliverables & Objectives
@@ -68,8 +68,6 @@ All **9 target species** were analysed. The final analyses use the phased **ncom
 
 TE % = EDTA-annotated TE bases (union of intervals, overlaps merged) divided by assembly length. Compare numbers only within one assembly set: the early GCA tables (`results/cc_clade_*.tsv`, six species) summed overlaps within each TE class and are not comparable with the final values. The final values are listed in `docs/final/numbers.tsv`.
 
-**Analysis-data scope in this repository snapshot:** the file `Oryza-TE-Analysis-Pipeline/results/cc_clade_genome_annot.tsv` contains six species (*O. officinalis*, *O. minuta*, *O. malampuzhaensis*, *O. alta*, *O. latifolia*, and *O. grandiglumis*). The full-genome TE composition report in the same results directory also reports these six species. Therefore, figures and numerical summaries generated from those files should be read as six-species results; assembly availability for all nine target species does not by itself mean that all nine are already represented in the current analysis tables.
-
 ---
 ## Coverage of the project plan
 
@@ -97,8 +95,6 @@ Wording: "no evidence of enrichment" is not "proof of absence". P-values are per
 
 Figures below are the selected primary visualizations for the main body of this README. They are arranged two per row to keep the page compact while remaining readable.
 
-
-
 <table>
   <tr>
     <td width="50%"><img src="docs/poster/R1_composition.png" alt="TE composition" width="100%"><br><sub>R1. TE composition in nine species</sub></td>
@@ -120,9 +116,6 @@ Figures below are the selected primary visualizations for the main body of this 
     <td width="50%"><img src="docs/poster/R4_gene_vicinity_profile.png" alt="Gene vicinity" width="100%"><br><sub>R4. TE next to genes</sub></td>
     <td width="50%"><img src="docs/poster/R5_gene_vicinity_subgenomes.png" alt="Gene vicinity by subgenome" width="100%"><br><sub>R5. TE next to genes, by subgenome</sub></td>
   </tr>
-
-  <!-- Старые фигуры из предыдущей версии Main figures -->
-
   <tr>
     <td width="50%"><img src="docs/poster/1_total_domains_per_species_R.png" alt="1 total domains per species R" width="100%"><br><sub>1. Total domains per species (R)</sub></td>
     <td width="50%"><img src="docs/poster/fig_karyotype_officinalis_density.png" alt="TE density officinalis" width="100%"><br><sub>TE density across <i>O. officinalis</i> chromosomes (1 Mb windows)</sub></td>
@@ -183,7 +176,7 @@ Additional chromosome-level visualizations and exploratory figures are retained 
 
 ## Figure Gallery
 
-All remaining figures are kept in this supplementary gallery. The five selected main figures above are intentionally not repeated here. PNG files are displayed as compact previews; PDF drafts are linked because GitHub Markdown does not render PDF files as inline images.
+All remaining figures are kept in this supplementary gallery. The selected main figures above are intentionally not repeated here. PNG files are displayed as compact previews; PDF drafts are linked because GitHub Markdown does not render PDF files as inline images.
 
 <table>
   <tr>
