@@ -6,6 +6,7 @@ This repository contains the bioinformatic pipeline, data analysis scripts, and 
 
 The project aims to assess TE abundance, superfamily composition, and evolutionary dynamics (expansions/contractions), test and validate the **RiTE database**, and correlate TE distribution with large-scale structural variations (inversions and genome rearrangements).
 
+| Every number in the report, with source file and script | [`docs/final/numbers.tsv`](docs/final/numbers.tsv) |
 ---
 
 ## Deliverables & Objectives
@@ -58,6 +59,19 @@ The repository snapshot used to prepare this README contains accession numbers a
 **Analysis-data scope in this repository snapshot:** the file `Oryza-TE-Analysis-Pipeline/results/cc_clade_genome_annot.tsv` contains six species (*O. officinalis*, *O. minuta*, *O. malampuzhaensis*, *O. alta*, *O. latifolia*, and *O. grandiglumis*). The full-genome TE composition report in the same results directory also reports these six species. Therefore, figures and numerical summaries generated from those files should be read as six-species results; assembly availability for all nine target species does not by itself mean that all nine are already represented in the current analysis tables.
 
 ---
+## Coverage of the project plan
+
+Each expected deliverable of the project description, what was done, and where to find it.
+
+| # | Expected deliverable | What was delivered | Evidence |
+|---|---|---|---|
+| 1 | **TE annotation dataset**: standardized annotations for representative genomes, with major classes, superfamilies and families | EDTA annotation of all 9 CC-clade species on phased assemblies (15 subgenome units). TEs classified into LTR, DNA transposons, LINE and others, and into superfamilies (Gypsy, Copia, CACTA, Mutator, hAT, PIF, Tc1/Mariner, Helitron, LINE). Intact versus decayed copies are separated. | Report §2–3.1; `Oryza-TE-Analysis-Pipeline/results/`; figures R1, F2 |
+| 2 | **RiTE database validation**: test against genomes, document missing, redundant or misclassified families | Whole-genome comparison of EDTA with RiTE v2 on *O. officinalis*: 62.8% vs 63.5% of the genome, base-pair Jaccard 0.85, 92.5% of EDTA bases also in RiTE. A control run on one chromosome showed that annotating a single chromosome under-detects TEs (56.5% vs 64.8%), so whole-genome runs are used. The curated panEDTA v4.1 library (received 16 Dec) is the input for the family-level check. | Report §3.6; figures R3, F12 |
+| 3 | **Comparative analysis** of abundance, composition and distribution among species and genome types (focus: 3 CC, 3 BBCC, 3 CCDD) | TE content 59.8–64.3% of each assembly (LTR 32.9–43.6%, DNA transposons 19.3–28.4%, intact 7.1–11.5%). CC diploids have the most LTR and the least DNA transposons. TEs are clustered along chromosomes (index 2.4–3.5) and strongly anti-correlated with gene density (Spearman −0.88 to −0.82). Subgenome comparison: total TE content does not differ, DNA transposons are higher in C than in D in all three CCDD species (+2.1 to +3.5 percentage points). Genome types follow geography (CCDD in the Americas, CC and BBCC in Asia and Africa). | Report §3.1–3.4; figures R1, F1, F2, F3, F7, F8, F11 |
+| 4 | **Evolutionary analysis**: TE patterns related to genome rearrangements | 22 inversions and 9 homoeologous exchanges tested (52 inversions at a looser setting). No evidence of TE enrichment at breakpoints (all-TE ratio 1.03 and 1.00); effects above about 13% and 20% would have been detected. Lineage-specific signals at superfamily level: DNA transposons in C versus D; Tc1/Mariner, PIF and hAT enriched upstream of genes, Helitron in the diploids (exploratory, bootstrap over genes). | Report §3.5, §3.7; figures R2, F5, R4–R7, F14 |
+| 5 | **Visualization and reproducible workflow**: publication-quality figures, summary tables, documented workflow usable on more genomes | numbered figures F1–F14 and R figures R1–R7; frozen summary tables; Python steps 1–18 and R scripts; one Slurm runner for the HPC that writes every result to a new folder; rebuild instructions; an independent R re-computation of the gene-vicinity result (0 mismatches in 9,440 values). | `Oryza-TE-Analysis-Pipeline/scripts/`, `.../R/`, `.../README_REBUILD.md` |
+
+**What goes beyond the plan:** a power analysis for the breakpoint test, a null model for TE clustering, the gene-vicinity analysis (TE next to genes) with a superfamily breakdown, and the comparison between early GCA assemblies and the final ncomms2024 assemblies.
 
 ## Main Figures
 
@@ -255,36 +269,18 @@ For the original figure inventory and notes stored with the poster assets, see [
 
 
 
-# Transposable elements in the *Oryza* CC-clade: abundance, subgenomes, rearrangements and gene vicinity
 
-Nine *Oryza* species with CC (3), BBCC (3) and CCDD (3) genomes, annotated with EDTA on phased assemblies and compared against the RiTE v2 database. Project at the Arizona Genomics Institute, University of Arizona (Sep–Dec 2026), supervised by Dr. Md Nafis ul Alam and Prof. Rod A. Wing.
 
-| Final research product | |
-|---|---|
-| Written report (PDF) | [`docs/final/Oryza_CC-clade_TE_report.pdf`](docs/final/Oryza_CC-clade_TE_report.pdf) |
-| Poster (PDF for print / PPTX) | [`docs/final/DA_OTE_final_print.pdf`](docs/final/DA_OTE_final_print.pdf) · [`docs/final/DA_OTE_final.pptx`](docs/final/DA_OTE_final.pptx) |
-| Every number in the report, with source file and script | [`docs/final/numbers.tsv`](docs/final/numbers.tsv) |
 
-The poster was presented to the lab (including Dr. Alam and Prof. Wing) on 16 December 2026.
 
----
 
-## Coverage of the project plan
 
-Each expected deliverable of the project description, what was done, and where to find it.
 
-| # | Expected deliverable | What was delivered | Evidence |
-|---|---|---|---|
-| 1 | **TE annotation dataset**: standardized annotations for representative genomes, with major classes, superfamilies and families | EDTA annotation of all 9 CC-clade species on phased assemblies (15 subgenome units). TEs classified into LTR, DNA transposons, LINE and others, and into superfamilies (Gypsy, Copia, CACTA, Mutator, hAT, PIF, Tc1/Mariner, Helitron, LINE). Intact versus decayed copies are separated. | Report §2–3.1; `Oryza-TE-Analysis-Pipeline/results/`; figures R1, F2 |
-| 2 | **RiTE database validation**: test against genomes, document missing, redundant or misclassified families | Whole-genome comparison of EDTA with RiTE v2 on *O. officinalis*: 62.8% vs 63.5% of the genome, base-pair Jaccard 0.85, 92.5% of EDTA bases also in RiTE. A control run on one chromosome showed that annotating a single chromosome under-detects TEs (56.5% vs 64.8%), so whole-genome runs are used. The curated panEDTA v4.1 library (received 16 Dec) is the input for the family-level check. | Report §3.6; figures R3, F12 |
-| 3 | **Comparative analysis** of abundance, composition and distribution among species and genome types (focus: 3 CC, 3 BBCC, 3 CCDD) | TE content 59.8–64.3% of each assembly (LTR 32.9–43.6%, DNA transposons 19.3–28.4%, intact 7.1–11.5%). CC diploids have the most LTR and the least DNA transposons. TEs are clustered along chromosomes (index 2.4–3.5) and strongly anti-correlated with gene density (Spearman −0.88 to −0.82). Subgenome comparison: total TE content does not differ, DNA transposons are higher in C than in D in all three CCDD species (+2.1 to +3.5 percentage points). Genome types follow geography (CCDD in the Americas, CC and BBCC in Asia and Africa). | Report §3.1–3.4; figures R1, F1, F2, F3, F7, F8, F11 |
-| 4 | **Evolutionary analysis**: TE patterns related to genome rearrangements | 22 inversions and 9 homoeologous exchanges tested (52 inversions at a looser setting). No evidence of TE enrichment at breakpoints (all-TE ratio 1.03 and 1.00); effects above about 13% and 20% would have been detected. Lineage-specific signals at superfamily level: DNA transposons in C versus D; Tc1/Mariner, PIF and hAT enriched upstream of genes, Helitron in the diploids (exploratory, bootstrap over genes). | Report §3.5, §3.7; figures R2, F5, R4–R7, F14 |
-| 5 | **Visualization and reproducible workflow**: publication-quality figures, summary tables, documented workflow usable on more genomes | numbered figures F1–F14 and R figures R1–R7; frozen summary tables; Python steps 1–18 and R scripts; one Slurm runner for the HPC that writes every result to a new folder; rebuild instructions; an independent R re-computation of the gene-vicinity result (0 mismatches in 9,440 values). | `Oryza-TE-Analysis-Pipeline/scripts/`, `.../R/`, `.../README_REBUILD.md` |
-| 6 | **Final research product**: short report and poster | Report (PDF) and poster (PPTX and print PDF), presented to the lab on 16 December 2026. | `docs/final/` |
 
-**What goes beyond the plan:** a power analysis for the breakpoint test, a null model for TE clustering, the gene-vicinity analysis (TE next to genes) with a superfamily breakdown, and the comparison between early GCA assemblies and the final ncomms2024 assemblies.
+55555555555555555555555555555555555555555555555555555555
 
-**Open extensions (listed in the report, section "Next steps"):** family-level check of RiTE with the curated panEDTA v4.1 library, family-level expansion and contraction, and a formal geography and ecology test.
+ 
+  
 
 ---
 
