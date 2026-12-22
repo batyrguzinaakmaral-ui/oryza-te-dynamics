@@ -6,7 +6,7 @@ This repository contains the bioinformatic pipeline, data analysis scripts, and 
 
 The project aims to assess TE abundance, superfamily composition, and evolutionary dynamics (expansions/contractions), test and validate the **RiTE database**, and correlate TE distribution with large-scale structural variations (inversions and genome rearrangements).
 
-Every number in the report, with source file and script  [`docs/final/numbers.tsv`](docs/final/numbers.tsv) 
+Every number in the report, with source file and script  [/https://github.com/batyrguzinaakmaral-ui/oryza-te-dynamics/blob/main/Oryza-TE-Analysis-Pipeline/results/numbers.tsv) ]
 ---
 
 ## Deliverables & Objectives
